@@ -4,7 +4,7 @@ Web estática en español (GitHub Pages, rama `main`): https://rvillalba1983.git
 Muestra los 10 mejores descuentos entre 50 cosas vigiladas y una sección para la zona de Granada, para quien compra desde España.
 
 - `datos/vigilados.json`: las 50 cosas (siempre 50), con categoría y utilidad de 1 a 5.
-- `datos/manuales.json`: suscripciones, servicios y Granada. Lo repasa Claude una vez al mes siguiendo `ACTUALIZAR.md`.
+- `datos/manuales.json`: suscripciones, servicios y Granada. Lo repasa Claude cada domingo siguiendo `ACTUALIZAR.md`.
 - `datos/automaticas.json`: lo escribe `scripts/recoger.py` (tecnología, casa, juegos y comprobación de las suscripciones). No lo edites a mano.
 - `scripts/construir.py`: une las dos, puntúa y genera `index.html` con `scripts/plantilla.html`. No edites `index.html` a mano.
 - `.github/workflows/actualizar.yml` recoge, genera y publica los días 3, 6, 9… 30, y también al subir cambios de datos o scripts a `main`. Si cambian los días, cambia también `DIAS` en `construir.py`.

@@ -19,7 +19,7 @@ DIAS = range(3, 31, 3)
 MESES = ("enero febrero marzo abril mayo junio julio agosto septiembre "
          "octubre noviembre diciembre").split()
 MAX_AUTOMATICA = 3   # días desde la última comprobación de una oferta
-MAX_MANUAL = 35      # las manuales se repasan una vez al mes
+MAX_MANUAL = 14      # las manuales se repasan cada domingo; deja margen si falla uno
 MAX_POR_CATEGORIA = 4
 MIN_DESCUENTO = 20
 COLORES = ["amarillo", "rosa", "verde", "naranja"]
