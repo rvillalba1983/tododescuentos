@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Valida datos/candidatas.json, calcula el top 10 y genera index.html.
+
+Uso: python3 scripts/construir.py          (genera la web)
+     python3 scripts/construir.py --probar (solo valida y muestra el ranking)
+"""
+import json
+import re
+import sys
+from datetime import date, timedelta
+from html import escape
+from pathlib import Path
+from string import Template
+
+RAIZ = Path(__file__).resolve().parent.parent
+# Días del mes en que se actualiza. Debe coincidir con la tarea programada.
+DIAS = range(3, 31, 3)
+MESES = ("enero febrero marzo abril mayo junio julio agosto septiembre "
+         "octubre noviembre diciembre").split()
+MAX_ANTIGUEDAD = 3   # días desde la última comprobación de una oferta
+MAX_POR_CATEGORIA = 4
+MIN_DESCUENTO = 20
+COLORES = ["amarillo", "rosa", "verde", "naranja"]
+
+
+def fecha(texto):
+    return date.fromisoformat(texto)
+
+
+def en_letra(d, con_anio=False):
+    return f"{d.day} de {MESES[d.month - 1]}" + (f" de {d.year}" if con_anio else "")
+
+
+def euros(n):
+    if n == 0:
+        return "Gratis"
+    texto = f"{n:,.2f}".replace(",", "_").replace(".", ",").replace("_", ".")
+    return texto.removesuffix(",00") + "\u00a0€"
+
+
+def descuento(o):
+    return round(100 * (1 - o["precio"] / o["antes"]))
+
+
+def puntos(o, vigilado):
+    """60 % descuento, 30 % utilidad y 10 % ahorro en euros (con tope en 100 €)."""
+    ahorro = min(o["antes"] - o["precio"], 100)
+    return round(0.6 * descuento(o) + 6 * vigilado["utilidad"] + ahorro / 10, 1)
+
+
+def siguiente(d):
+    d += timedelta(days=1)
+    while d.day not in DIAS:
+        d += timedelta(days=1)
+    return d
+
+
+def revisar(o, edicion, errores):
+    """Anota los datos incorrectos y dice si la oferta sigue siendo publicable."""
+    nombre = o.get("titulo", "(sin título)")
+    antes = len(errores)
+    for campo in ("titulo", "detalle", "enlace", "fuente", "fuente_nombre", "comprobado"):
+        if not o.get(campo):
+            errores.append(f"{nombre}: falta «{campo}»")
+    for campo in ("enlace", "fuente"):
+        if not re.match(r"https://[^\s\"<>]+$", o.get(campo) or ""):
+            errores.append(f"{nombre}: «{campo}» no es una dirección https")
+    p, a = o.get("precio"), o.get("antes")
+    if not isinstance(p, (int, float)) or not isinstance(a, (int, float)) or not 0 <= p < a:
+        errores.append(f"{nombre}: hacen falta «precio» y «antes», y que baje de verdad")
+    if len(errores) > antes:
+        return False
+    if o.get("hasta") and fecha(o["hasta"]) < edicion:
+        return False
+    return 0 <= (edicion - fecha(o["comprobado"])).days <= MAX_ANTIGUEDAD
+
+
+def elegir(datos, vigilados, edicion, errores):
+    mejores = {}
+    for o in datos["ofertas"]:
+        if o.get("id") not in vigilados:
+            errores.append(f"{o.get('titulo')}: «{o.get('id')}» no está en vigilados.json")
+            continue
+        if not revisar(o, edicion, errores) or descuento(o) < MIN_DESCUENTO:
+            continue
+        o["puntos"] = puntos(o, vigilados[o["id"]])
+        if o["id"] not in mejores or o["puntos"] > mejores[o["id"]]["puntos"]:
+            mejores[o["id"]] = o
+    top, usadas = [], {}
+    for o in sorted(mejores.values(), key=lambda x: -x["puntos"]):
+        categoria = vigilados[o["id"]]["categoria"]
+        if usadas.get(categoria, 0) < MAX_POR_CATEGORIA and len(top) < 10:
+            usadas[categoria] = usadas.get(categoria, 0) + 1
+            top.append(o)
+    return top, mejores
+
+
+def cartel(o):
+    return "Gratis" if o["precio"] == 0 else f"−{descuento(o)}\u00a0%"
+
+
+def precios(o):
+    ahora = "0\u00a0€" if o["precio"] == 0 else euros(o["precio"])
+    return (f'<p class="precio"><strong>{ahora}</strong> '
+            f'<s><span class="oculto">antes </span>{euros(o["antes"])}</s></p>')
+
+
+def pie(o):
+    plazo = (f'Hasta el {en_letra(fecha(o["hasta"]), True)}.' if o.get("hasta")
+             else "Sin fecha de fin anunciada.")
+    condiciones = f'<p class="condiciones">{escape(o["condiciones"])}</p>' if o.get("condiciones") else ""
+    return (f'{condiciones}<p class="plazo">{plazo} Dato de '
+            f'<a href="{escape(o["fuente"])}" rel="noopener">{escape(o["fuente_nombre"])}</a>, '
+            f'comprobado el {en_letra(fecha(o["comprobado"]))}.</p>')
+
+
+def atributo_fin(o):
+    return f' data-hasta="{o["hasta"]}"' if o.get("hasta") else ""
+
+
+def html_oferta(o, puesto):
+    return f"""<li class="oferta {COLORES[(puesto - 1) % 4]}"{atributo_fin(o)}>
+  <div class="cartulina"><span class="puesto"><span class="oculto">Puesto </span>{puesto}</span><span class="rebaja">{cartel(o)}</span></div>
+  <div class="ficha">
+    <h3>{escape(o["titulo"])}</h3>
+    {precios(o)}
+    <p>{escape(o["detalle"])}</p>
+    {pie(o)}
+    <a class="boton" href="{escape(o["enlace"])}" rel="noopener">Ver oferta<span class="oculto">: {escape(o["titulo"])}</span></a>
+  </div>
+</li>"""
+
+
+def html_granada(o):
+    return f"""<li class="azulejo"{atributo_fin(o)}>
+  <p class="rebaja">{cartel(o)}</p>
+  <div>
+    <h3>{escape(o["titulo"])}</h3>
+    <p class="zona">{escape(o.get("zona", "Granada"))}</p>
+    {precios(o)}
+    <p>{escape(o["detalle"])}</p>
+    {pie(o)}
+    <a class="boton" href="{escape(o["enlace"])}" rel="noopener">Ver oferta<span class="oculto">: {escape(o["titulo"])}</span></a>
+  </div>
+</li>"""
+
+
+def html_siempre(o):
+    return (f'<li><h4><a href="{escape(o["enlace"])}" rel="noopener">{escape(o["titulo"])}</a></h4>'
+            f'<p>{escape(o["detalle"])}</p></li>')
+
+
+def html_vigilados(vigilados, con_oferta):
+    grupos = {}
+    for v in vigilados.values():
+        grupos.setdefault(v["categoria"], []).append(v)
+    partes = []
+    for categoria, cosas in grupos.items():
+        filas = "".join(
+            f'<li>{escape(v["nombre"])}'
+            + (f' <b>{cartel(con_oferta[v["id"]])}</b>' if v["id"] in con_oferta else "")
+            + "</li>" for v in cosas)
+        partes.append(f"<section><h3>{escape(categoria)}</h3><ul>{filas}</ul></section>")
+    return "\n".join(partes)
+
+
+def main():
+    leer = lambda f: json.loads((RAIZ / "datos" / f).read_text(encoding="utf-8"))
+    vigilados = {v["id"]: v for v in leer("vigilados.json")}
+    datos = leer("candidatas.json")
+    edicion, errores = fecha(datos["edicion"]), []
+    if len(vigilados) != 50:
+        errores.append(f"vigilados.json debe tener 50 cosas y tiene {len(vigilados)}")
+
+    top, mejores = elegir(datos, vigilados, edicion, errores)
+    granada = [o for o in datos["granada"] if revisar(o, edicion, errores)]
+    granada.sort(key=lambda o: -descuento(o))
+    if len(top) < 10:
+        errores.append(f"Solo hay {len(top)} ofertas válidas para el top; hacen falta 10")
+    if len(granada) < 3:
+        errores.append(f"Solo hay {len(granada)} ofertas válidas de Granada; hacen falta 3")
+
+    for n, o in enumerate(top, 1):
+        print(f"{n:2}. {o['puntos']:5}  {cartel(o):>7}  {o['titulo']}")
+    if errores:
+        sys.exit("\nNo se genera la web:\n- " + "\n- ".join(errores))
+    if "--probar" in sys.argv:
+        return
+
+    plantilla = Template((RAIZ / "scripts" / "plantilla.html").read_text(encoding="utf-8"))
+    (RAIZ / "index.html").write_text(plantilla.substitute(
+        edicion=en_letra(edicion, True),
+        edicion_iso=edicion.isoformat(),
+        siguiente=en_letra(siguiente(edicion)),
+        top="\n".join(html_oferta(o, n) for n, o in enumerate(top, 1)),
+        granada="\n".join(map(html_granada, granada)),
+        granada_siempre="\n".join(map(html_siempre, datos["granada_siempre"])),
+        vigilados=html_vigilados(vigilados, mejores),
+    ), encoding="utf-8")
+    print("\nindex.html generado")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tododescuentos: los 10 mejores descuentos, cada 3 días</title>
+<meta name="description" content="Los 10 mejores descuentos entre 50 productos, servicios y suscripciones, con una sección para Granada. Edición del $edicion.">
+<meta property="og:title" content="Tododescuentos">
+<meta property="og:description" content="Los 10 mejores descuentos, renovados cada 3 días. Con sección de Granada.">
+<meta property="og:url" content="https://rvillalba1983.github.io/tododescuentos/">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cabecera">
+  <a class="marca" href="./">Tododescuentos</a>
+  <nav aria-label="Secciones"><a href="#top">Top 10</a><a href="#granada">Granada</a><a href="#vigilados">Las 50</a></nav>
+</header>
+<main>
+  <div class="entrada">
+    <h1>Los 10 mejores descuentos de estos días</h1>
+    <p>Vigilamos 50 productos, servicios y suscripciones que se usan de verdad y nos quedamos con las 10 mejores rebajas.</p>
+    <p class="edicion">Edición del <time datetime="$edicion_iso">$edicion</time>. La próxima sale el $siguiente.</p>
+  </div>
+  <ol class="top" id="top">
+$top
+  </ol>
+  <section class="granada" id="granada">
+    <div class="ancho">
+      <h2>Descuentos en Granada</h2>
+      <p class="intro">Ofertas para la ciudad, el área metropolitana y Sierra Nevada.</p>
+      <ul class="azulejos">
+$granada
+      </ul>
+      <h3 class="siempre-titulo">Gratis o rebajado todo el año</h3>
+      <ul class="siempre">
+$granada_siempre
+      </ul>
+    </div>
+  </section>
+  <section class="vigilados ancho" id="vigilados">
+    <h2>Las 50 cosas que vigilamos</h2>
+    <p class="intro">Las que llevan un porcentaje tienen una oferta comprobada en esta edición. En las demás no hemos encontrado ninguna que podamos confirmar.</p>
+    <div class="grupos">
+$vigilados
+    </div>
+  </section>
+  <section class="metodo ancho">
+    <h2>Cómo elegimos</h2>
+    <p>Cada oferta suma puntos por su descuento (60 %), por lo útil que es en el día a día (30 %) y por los euros que ahorra (10 %). Entran como mucho cuatro del mismo tipo.</p>
+    <p>Siempre que se puede, comparamos con el precio medio o habitual y no con el recomendado por el fabricante, que suele estar inflado. Los precios cambian rápido: confírmalos en la tienda antes de comprar.</p>
+    <p>Esta web no cobra comisión por ningún enlace.</p>
+  </section>
+</main>
+<script>
+// Entre una edición y la siguiente, marca las ofertas que ya han terminado.
+const hoy = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
+for (const oferta of document.querySelectorAll("[data-hasta]")) {
+  if (oferta.dataset.hasta < hoy) {
+    oferta.classList.add("terminada");
+    oferta.querySelector(".rebaja").textContent = "Terminada";
+  }
+}
+</script>
+</body>
+</html>

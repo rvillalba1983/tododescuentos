@@ -1,0 +1,96 @@
+:root {
+  --negro: #000;
+  --papel: #fff;
+  --gris: #4d5358;
+  --amarillo: #ffe600;
+  --rosa: #ff7ac3;
+  --verde: #6dea5a;
+  --naranja: #ffa02e;
+  --cobalto: #17388f;
+  --loza: #eef4ff;
+  --verde-loza: #1b7a4b;
+  --cartel: "Bowlby One", "Arial Black", sans-serif;
+  --estrella: polygon(50% 0, 61% 12%, 75% 6%, 80% 21%, 95% 25%, 89% 39%, 100% 50%, 89% 61%, 95% 75%, 80% 80%, 75% 94%, 61% 88%, 50% 100%, 39% 88%, 25% 94%, 20% 80%, 5% 75%, 11% 61%, 0 50%, 11% 39%, 5% 25%, 20% 21%, 25% 6%, 39% 12%);
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { font: 400 1.0625rem/1.5 Figtree, system-ui, sans-serif; color: var(--negro); background: var(--papel); }
+ul, ol { list-style: none; padding: 0; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--cobalto); outline-offset: 3px; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+h1, h2 { font-family: var(--cartel); font-weight: 400; line-height: 1.08; text-wrap: balance; }
+h2 { font-size: clamp(1.7rem, 4.5vw, 2.6rem); }
+
+.cabecera, .entrada, .top, .ancho { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
+.cabecera { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 2rem; padding-block: 1.25rem; }
+.marca { font-family: var(--cartel); font-size: 1.2rem; text-decoration: none; }
+.cabecera nav { display: flex; gap: 1.25rem; font-weight: 600; }
+
+.entrada { padding-block: 2rem 2.5rem; }
+.entrada h1 { font-size: clamp(2.2rem, 7vw, 4.4rem); max-width: 15ch; margin-bottom: 1.25rem; }
+.entrada p { max-width: 58ch; font-size: 1.15rem; }
+.entrada .edicion { margin-top: .5rem; font-weight: 600; }
+
+.amarillo { --color: var(--amarillo); }
+.rosa { --color: var(--rosa); }
+.verde { --color: var(--verde); }
+.naranja { --color: var(--naranja); }
+
+.oferta { display: grid; grid-template-columns: 15rem 1fr; gap: 2rem; align-items: center; padding-block: 1.75rem; }
+.cartulina { position: relative; background: var(--color); min-height: 8.5rem; display: grid; place-items: center; padding: 1rem; }
+.oferta:nth-child(odd) .cartulina { rotate: -1.5deg; }
+.oferta:nth-child(even) .cartulina { rotate: 1.2deg; }
+.oferta .rebaja { font: 400 2.7rem/1 var(--cartel); white-space: nowrap; }
+.puesto { position: absolute; top: .5rem; left: .75rem; font-weight: 800; font-size: 1.25rem; }
+.ficha h3 { font-size: 1.4rem; font-weight: 800; line-height: 1.2; }
+.ficha p { max-width: 65ch; }
+.precio { margin-block: .2rem .4rem; }
+.precio strong { font-size: 1.5rem; font-weight: 800; }
+.precio s { color: var(--gris); margin-left: .4rem; }
+.condiciones, .plazo { color: var(--gris); font-size: .95rem; }
+.boton { display: inline-block; margin-top: .8rem; padding: .5rem 1.1rem; background: var(--negro); color: #fff; font-weight: 600; text-decoration: none; }
+.boton:hover { background: var(--cobalto); }
+
+.oferta:first-child { grid-template-columns: minmax(0, 26rem) 1fr; gap: 3rem; padding-block: 0 2.5rem; }
+.oferta:first-child .cartulina { clip-path: var(--estrella); aspect-ratio: 1; rotate: -6deg; }
+.oferta:first-child .rebaja { font-size: clamp(3rem, 7.5vw, 5rem); }
+.oferta:first-child .puesto { top: 21%; left: 0; right: 0; text-align: center; font-size: 1.8rem; }
+.oferta:first-child h3 { font-size: clamp(1.7rem, 4vw, 2.4rem); }
+.oferta:first-child .precio strong { font-size: 2.2rem; }
+.terminada { opacity: .6; }
+.oferta.terminada .cartulina { background: #ddd; }
+.oferta.terminada .rebaja, .oferta.terminada:first-child .rebaja { font-size: 1.7rem; }
+
+.granada { margin-top: 3rem; padding-block: 4rem; background: var(--loza); color: var(--cobalto); border-block: 14px solid var(--cobalto); }
+.intro { margin-top: .6rem; max-width: 62ch; }
+.azulejos { margin-top: 2rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.azulejo { background: #fff; border: 3px solid var(--cobalto); padding: 1.5rem; display: grid; grid-template-columns: 6.5rem 1fr; gap: 1.25rem; }
+.azulejo:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+.azulejo > .rebaja { width: 6.5rem; height: 6.5rem; display: grid; place-items: center; align-self: start; font: 400 1.15rem/1 var(--cartel); color: #fff; background: var(--verde-loza); white-space: nowrap; clip-path: polygon(50% 0, 64.6% 14.6%, 85.4% 14.6%, 85.4% 35.4%, 100% 50%, 85.4% 64.6%, 85.4% 85.4%, 64.6% 85.4%, 50% 100%, 35.4% 85.4%, 14.6% 85.4%, 14.6% 64.6%, 0 50%, 14.6% 35.4%, 14.6% 14.6%, 35.4% 14.6%); }
+.azulejo.terminada > .rebaja { font-size: .75rem; background: var(--gris); }
+.azulejo h3 { font-size: 1.2rem; line-height: 1.25; font-weight: 800; }
+.zona { font-weight: 600; color: var(--verde-loza); }
+.azulejo .boton { background: var(--cobalto); }
+.azulejo .boton:hover { background: var(--verde-loza); }
+.siempre-titulo { margin-top: 3rem; font-size: 1.5rem; font-weight: 800; }
+.siempre { margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.5rem 2.5rem; }
+.siempre h4 { font-size: 1.05rem; font-weight: 800; }
+
+.vigilados { padding-block: 4rem 3rem; }
+.grupos { margin-top: 2rem; columns: 3 16rem; column-gap: 3rem; }
+.grupos section { break-inside: avoid; margin-bottom: 2rem; }
+.grupos h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: .3rem; }
+.grupos li { padding-block: .15rem; }
+.grupos b { background: var(--amarillo); padding: .05rem .4rem; font-weight: 800; white-space: nowrap; }
+.metodo { padding-bottom: 5rem; }
+.metodo p { max-width: 65ch; margin-top: .9rem; }
+
+@media (max-width: 48rem) {
+  .oferta, .oferta:first-child { grid-template-columns: 1fr; gap: 1.1rem; }
+  .cartulina { min-height: 6.5rem; width: 14rem; }
+  .oferta:first-child .cartulina { width: min(100%, 21rem); margin-inline: auto; }
+  .azulejos { grid-template-columns: 1fr; }
+  .azulejo { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

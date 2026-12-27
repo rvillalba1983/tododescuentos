@@ -1,0 +1,265 @@
+{
+  "edicion": "2026-12-27",
+  "ofertas": [
+    {
+      "id": "spotify",
+      "titulo": "3 meses de Spotify Premium gratis",
+      "precio": 0,
+      "antes": 35.97,
+      "detalle": "Plan Individual, sin anuncios.",
+      "condiciones": "Solo si nunca has tenido Premium. Después, 11,99 € al mes si no cancelas.",
+      "hasta": "2026-12-31",
+      "enlace": "https://www.spotify.com/es/premium/",
+      "fuente": "https://es.headtopics.com/news/spotify-ofrece-tres-meses-de-premium-gratis-para-escuchar-90862285",
+      "fuente_nombre": "CincoDías, vía Head Topics",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "audible",
+      "titulo": "3 meses de audiolibros en Audible gratis",
+      "precio": 0,
+      "antes": 29.97,
+      "detalle": "Más de 90.000 audiolibros y pódcast.",
+      "condiciones": "Los 3 meses son para clientes de Amazon Prime; el resto tiene 30 días. Después, 9,99 € al mes en el plan Premium.",
+      "hasta": null,
+      "enlace": "https://chollero.es/chollo/vuelve-la-promo-de-amazon-audible-3-meses-gratis-15440",
+      "fuente": "https://chollero.es/chollo/vuelve-la-promo-de-amazon-audible-3-meses-gratis-15440",
+      "fuente_nombre": "Chollero",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "router",
+      "titulo": "Router MSI Radix AXE6600 con wifi 6E",
+      "precio": 79.99,
+      "antes": 290.21,
+      "detalle": "Triple banda, en Amazon. Mínimo histórico.",
+      "condiciones": "El precio de antes es la media histórica en Amazon.",
+      "hasta": null,
+      "enlace": "https://chollero.es/chollo/router-gaming-msi-radix-axe6600-wifi-6e-tri-band-hasta-6600-mbps-20737",
+      "fuente": "https://chollero.es/chollo/router-gaming-msi-radix-axe6600-wifi-6e-tri-band-hasta-6600-mbps-20737",
+      "fuente_nombre": "Chollero",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "vpn",
+      "titulo": "Proton VPN, plan de 2 años",
+      "precio": 71.76,
+      "antes": 239.76,
+      "detalle": "Sale a 2,99 € al mes en lugar de 9,99 €.",
+      "condiciones": "Se pagan los 2 años por adelantado. La oferta no anuncia fecha de fin.",
+      "hasta": null,
+      "enlace": "https://protonvpn.com/es-es/pricing",
+      "fuente": "https://cybernews.com/es/vpn-ofertas/proton-vpn-oferta-navidad/",
+      "fuente_nombre": "Cybernews",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "steam",
+      "titulo": "Grand Theft Auto V Enhanced en Steam",
+      "precio": 12.99,
+      "antes": 44.79,
+      "detalle": "Un ejemplo de las rebajas de invierno, con cientos de juegos rebajados.",
+      "condiciones": "Incluye la tarjeta Great White Shark. El precio de antes está calculado a partir del 71 % de rebaja.",
+      "hasta": "2027-01-04",
+      "enlace": "https://store.steampowered.com/",
+      "fuente": "https://vandal.elespanol.com/reportaje/cuando-son-las-proximas-rebajas-de-steam-en-2020-fechas-y-predicciones",
+      "fuente_nombre": "Vandal",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "coursera",
+      "titulo": "Coursera Plus, primer año",
+      "precio": 171,
+      "antes": 354,
+      "detalle": "Acceso anual a sus cursos y certificados profesionales.",
+      "condiciones": "Solo nuevos suscriptores. Después se renueva a precio completo si no cancelas.",
+      "hasta": "2027-02-02",
+      "enlace": "https://www.coursera.org/courseraplus",
+      "fuente": "https://www.aieatingtheworld.com/articles/coursera-plus-discount",
+      "fuente_nombre": "AI Eating the World",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "cocina",
+      "titulo": "Cafetera Ninja Luxe Café Mini Plus",
+      "precio": 249,
+      "antes": 445.29,
+      "detalle": "Con molinillo integrado, en MediaMarkt y con envío gratis. Mínimo histórico.",
+      "condiciones": "El precio de antes es la media histórica.",
+      "hasta": null,
+      "enlace": "https://chollero.es/chollo/cafetera-ninja-luxe-cafe-mini-plus-1650w-1-taza-250g-cafe-grano-molinillo-integrado-platanegro-20722",
+      "fuente": "https://chollero.es/chollo/cafetera-ninja-luxe-cafe-mini-plus-1650w-1-taza-250g-cafe-grano-molinillo-integrado-platanegro-20722",
+      "fuente_nombre": "Chollero",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "auriculares",
+      "titulo": "Auriculares Beats Solo 4",
+      "precio": 109,
+      "antes": 178.86,
+      "detalle": "50 horas de batería, en Amazon y MediaMarkt. Mínimo histórico.",
+      "condiciones": "El precio de antes es el habitual en Carrefour.",
+      "hasta": null,
+      "enlace": "https://soydechollos.com/productos/auriculares-inalambricos-beats-solo-4-supraaurales-bluetooth-50h-auton-bd70b864-1cd4-4135-9604-dae4a0a30d20",
+      "fuente": "https://soydechollos.com/productos/auriculares-inalambricos-beats-solo-4-supraaurales-bluetooth-50h-auton-bd70b864-1cd4-4135-9604-dae4a0a30d20",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "ereader",
+      "titulo": "Kindle Colorsoft",
+      "precio": 164,
+      "antes": 250.95,
+      "detalle": "El Kindle con pantalla en color, en Amazon. Mínimo histórico.",
+      "condiciones": "El precio de antes es la media histórica en Amazon.",
+      "hasta": null,
+      "enlace": "https://chollero.es/chollo/lector-electronico-amazon-kindle-colorsoft-20729",
+      "fuente": "https://chollero.es/chollo/lector-electronico-amazon-kindle-colorsoft-20729",
+      "fuente_nombre": "Chollero",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "tele",
+      "titulo": "Televisor TCL 55C7L de 55 pulgadas",
+      "precio": 699,
+      "antes": 929,
+      "detalle": "Pantalla Mini LED.",
+      "condiciones": null,
+      "hasta": null,
+      "enlace": "https://www.euribor.com.es/2026/12/10/ofertas-de-la-semana-8-chollos-en-auriculares-robots-y-tvs-diciembre-2026/",
+      "fuente": "https://www.euribor.com.es/2026/12/10/ofertas-de-la-semana-8-chollos-en-auriculares-robots-y-tvs-diciembre-2026/",
+      "fuente_nombre": "Euribor.com.es",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "canva",
+      "titulo": "Canva Pro, plan anual",
+      "precio": 110,
+      "antes": 144,
+      "detalle": "Para una persona, frente a pagar 12 € cada mes.",
+      "condiciones": null,
+      "hasta": "2027-01-19",
+      "enlace": "https://www.canva.com/es_es/precios/",
+      "fuente": "https://www.chollometro.com/cupones/canva.com",
+      "fuente_nombre": "Chollometro",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "id": "fibra",
+      "titulo": "Adamo: fibra de 1 Gb y móvil ilimitado, 3 meses",
+      "precio": 72,
+      "antes": 111,
+      "detalle": "24 € al mes en lugar de 37 €.",
+      "condiciones": "Después, 37 € al mes. Depende de la cobertura.",
+      "hasta": null,
+      "enlace": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+      "fuente": "https://www.kelisto.es/internet/mejor-compra/tarifas-internet-movil-mas-baratas-2889",
+      "fuente_nombre": "Kelisto",
+      "comprobado": "2026-12-27"
+    }
+  ],
+  "granada": [
+    {
+      "titulo": "Metro de Granada con tarjeta",
+      "precio": 0.49,
+      "antes": 1.35,
+      "detalle": "Cada viaje con tarjeta monedero, frente al billete sencillo.",
+      "condiciones": "La tarjeta cuesta 0,30 € (caduca al año) o 1,80 € (no caduca). Recarga mínima de 5 €.",
+      "hasta": null,
+      "enlace": "https://www.granadadirect.com/transporte/metro-granada-precios/",
+      "fuente": "https://www.granadadirect.com/transporte/metro-granada-precios/",
+      "fuente_nombre": "Granada Direct",
+      "comprobado": "2026-12-27",
+      "zona": "Área metropolitana"
+    },
+    {
+      "titulo": "Autobús metropolitano con tarjeta",
+      "precio": 0.63,
+      "antes": 1.55,
+      "detalle": "Viaje dentro de una zona con la tarjeta del Consorcio. Tarifa de 2027.",
+      "condiciones": "Desde el 1 de enero. Quienes nacieron desde 2013 viajan gratis con la tarjeta joven.",
+      "hasta": "2027-12-31",
+      "enlace": "https://www.juntadeandalucia.es/boja/2026/241/88.html",
+      "fuente": "https://www.juntadeandalucia.es/boja/2026/241/88.html",
+      "fuente_nombre": "BOJA",
+      "comprobado": "2026-12-27",
+      "zona": "Área metropolitana"
+    },
+    {
+      "titulo": "Baños árabes para dos en el Macià Real de la Alhambra",
+      "precio": 44.99,
+      "antes": 90,
+      "detalle": "Circuito de 60 minutos.",
+      "condiciones": "Nuevos usuarios mayores de 18 años, con reserva. El cupón vale 6 meses.",
+      "hasta": null,
+      "enlace": "https://www.groupon.es/deals/banos-arabes-hotel-macia-real-alhambra-4",
+      "fuente": "https://www.groupon.es/deals/banos-arabes-hotel-macia-real-alhambra-4",
+      "fuente_nombre": "Groupon",
+      "comprobado": "2026-12-27",
+      "zona": "Granada"
+    },
+    {
+      "titulo": "Spa para cuatro en el Barceló Granada Congress",
+      "precio": 69.99,
+      "antes": 132,
+      "detalle": "Circuito con solárium, a 17,50 € por persona.",
+      "condiciones": "Desde 16 años y reservando 48 horas antes. El cupón vale 6 meses.",
+      "hasta": null,
+      "enlace": "https://www.groupon.es/deals/barcelo-granada-congress-2",
+      "fuente": "https://www.groupon.es/deals/barcelo-granada-congress-2",
+      "fuente_nombre": "Groupon",
+      "comprobado": "2026-12-27",
+      "zona": "Granada"
+    },
+    {
+      "titulo": "Circuito de aguas para dos en Sierra Nevada",
+      "precio": 64.99,
+      "antes": 120,
+      "detalle": "90 minutos en el YHI Spa Sol y Nieve, en Pradollano.",
+      "condiciones": "Con cita previa y desde 12 años.",
+      "hasta": "2027-04-01",
+      "enlace": "https://www.groupon.es/deals/yhi-spa-sol-y-nieve-1-1",
+      "fuente": "https://www.groupon.es/deals/yhi-spa-sol-y-nieve-1-1",
+      "fuente_nombre": "Groupon",
+      "comprobado": "2026-12-27",
+      "zona": "Sierra Nevada"
+    }
+  ],
+  "granada_siempre": [
+    {
+      "titulo": "La Alhambra, gratis los domingos",
+      "detalle": "Para quien vive o nació en la provincia. Se reserva el lunes de esa semana, por internet o en el Corral del Carbón.",
+      "enlace": "https://turismo.granada.org/en/free-entry",
+      "fuente_nombre": "Turismo de Granada",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "titulo": "Monumentos andalusíes, gratis los domingos",
+      "detalle": "El Bañuelo, Dar al-Horra, la Casa de Zafra, el Corral del Carbón y otros de la Dobla de Oro.",
+      "enlace": "https://turismo.granada.org/en/free-entry",
+      "fuente_nombre": "Turismo de Granada",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "titulo": "Catedral, Capilla Real y Cartuja, un día gratis",
+      "detalle": "Martes la Catedral, miércoles la Capilla Real y jueves la Cartuja, siempre con reserva.",
+      "enlace": "https://turismo.granada.org/en/free-entry",
+      "fuente_nombre": "Turismo de Granada",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "titulo": "Museos de la Junta, gratis cada día",
+      "detalle": "Arqueológico, Bellas Artes y Casa de los Tiros, para ciudadanos de la Unión Europea.",
+      "enlace": "https://turismo.granada.org/en/free-entry",
+      "fuente_nombre": "Turismo de Granada",
+      "comprobado": "2026-12-27"
+    },
+    {
+      "titulo": "Esquí a 10 € al día",
+      "detalle": "Forfait de Sierra Nevada para menores de 6 años y mayores de 70, con perfil en Sierra Nevada Club.",
+      "enlace": "https://www.granadadirect.com/sierra-nevada/forfait/",
+      "fuente_nombre": "Granada Direct",
+      "comprobado": "2026-12-27"
+    }
+  ]
+}
