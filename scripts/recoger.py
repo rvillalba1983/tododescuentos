@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Recoge ofertas de tecnología, casa y juegos y comprueba las suscripciones.
+"""Recoge ofertas de productos y juegos y comprueba las suscripciones.
 
+Las reglas de cada producto están en «buscar», dentro de datos/vigilados.json.
 Escribe datos/automaticas.json. No usa claves ni dependencias. Respeta robots.txt
 y espera entre peticiones. Si una fuente falla, avisa y sigue con las demás.
 """
@@ -20,26 +21,10 @@ HOY = datetime.now(MADRID).date().isoformat()
 AGENTE = ("Mozilla/5.0 (compatible; TododescuentosBot/1.0; "
           "+https://github.com/rvillalba1983/tododescuentos)")
 RADAR = "https://soydechollos.com"
-FICHAS_POR_COSA = 10
+FICHAS_POR_COSA = 4    # páginas de producto que se abren como mucho por cosa
+DESCUENTO_MINIMO = 20  # por debajo, ni se abre la ficha ni se guarda la oferta
+MARGEN_MINIMO = 1.15   # hasta un 15 % por encima del precio más bajo registrado
 USADO = re.compile(r"reacondicionad|segunda mano|usado|renewed|refurbish|versi[oó]n usa", re.I)
-
-# Cosa vigilada: categorías del radar, filtro del nombre, exclusiones y precio mínimo.
-COSAS = {
-    "movil": (["electronica/moviles"], r"", r"funda|protector|cargador|cable|soporte", 80),
-    "portatil": (["informatica/portatiles", "electronica/tablets"], r"",
-                 r"funda|soporte|teclado|l[aá]piz|kindle|kobo|ebook", 80),
-    "auriculares": (["electronica/auriculares"], r"", r"funda|almohadilla|soporte", 15),
-    "reloj": (["electronica/smartwatches"], r"", r"correa|protector|cargador", 25),
-    "ereader": (["electronica/tablets", "electronica"], r"kindle|kobo|ebook|e-reader|libro electr",
-                r"funda", 60),
-    "tele": (["electronica/tv-y-audio"], r"\btv\b|televisor|qled|oled",
-             r"soporte|mando|barra|fire tv|chromecast|reproductor|antena|cable", 90),
-    "router": (["informatica/redes-y-wifi"], r"router|mesh|deco|repetidor", r"cable", 15),
-    "robot": (["electrodomesticos/pequeno-electrodomestico", "electrodomesticos"],
-              r"robot.*(aspira|friega)|roomba|roborock|conga|dreame", r"recambio|filtro|cepillo|bolsa", 80),
-    "cocina": (["electrodomesticos/pequeno-electrodomestico", "electrodomesticos"],
-               r"cafetera|freidora", r"recambio|filtro|c[aá]psulas|accesorio|papel", 25),
-}
 
 
 def leer(url):
@@ -67,6 +52,7 @@ def nombre_corto(nombre):
 def productos(categoria, cache={}):
     """Lista completa de una categoría, sacada de los datos incrustados en la página."""
     if categoria not in cache:
+        cache[categoria] = None  # si falla, no se vuelve a pedir
         pagina = leer(f"{RADAR}/precios/{categoria}")
         datos = "".join(json.loads(f'"{t}"') for t in re.findall(
             r'self\.__next_f\.push\(\[1,"(.*?)"\]\)', pagina, re.S))
@@ -81,6 +67,8 @@ def productos(categoria, cache={}):
         if not lista:
             raise ValueError("la página no trae productos: puede haber cambiado")
         cache[categoria] = lista
+    if cache[categoria] is None:
+        raise ValueError("ya ha fallado antes")
     return cache[categoria]
 
 
@@ -111,7 +99,7 @@ def ficha(cosa, p):
     (tienda, (precio, enlace)), *otras = sorted(por_tienda.items(), key=lambda x: x[1][0])
     antes = round(median(v[0] for _, v in otras), 2)
     minimo = euros(p.get("minimo"))
-    if antes <= precio or not minimo or precio > minimo * 1.15:
+    if antes <= precio or not minimo or precio > minimo * MARGEN_MINIMO:
         return None
     detalle = f"En {tienda}."
     if precio <= minimo:
@@ -125,17 +113,26 @@ def ficha(cosa, p):
     }
 
 
-def tecnologia(cosa, reglas):
-    categorias, si, no, minimo = reglas
+def producto(cosa, reglas):
     vistos = {}
-    for categoria in categorias:
-        for p in productos(categoria):
-            n, precio = p["nombre"], p["claves"].get("precio") or 0
-            if (precio >= minimo and re.search(si, n, re.I) and not re.search(no, n, re.I)
+    for categoria in reglas["categorias"]:
+        try:
+            lista = productos(categoria)
+        except Exception as e:
+            print(f"AVISO {cosa}: no se ha podido leer «{categoria}» ({e})")
+            continue
+        for p in lista:
+            n, claves, minimo = p["nombre"], p["claves"], euros(p.get("minimo"))
+            precio = claves.get("precio") or 0
+            if (precio >= reglas["minimo"] and minimo and precio <= minimo * MARGEN_MINIMO
+                    and (claves.get("chollo") or (claves.get("descuento") or 0) >= DESCUENTO_MINIMO)
+                    and re.search(reglas["nombre"], n, re.I)
+                    and not (reglas["excluir"] and re.search(reglas["excluir"], n, re.I))
                     and not USADO.search(n)):
                 vistos[p["slug"]] = p
     orden = sorted(vistos.values(), key=lambda p: -(p["claves"].get("descuento") or 0))
     fichas = [f for p in orden[:FICHAS_POR_COSA] if (f := ficha(cosa, p))]
+    fichas = [f for f in fichas if 1 - f["precio"] / f["antes"] >= DESCUENTO_MINIMO / 100]
     return sorted(fichas, key=lambda f: f["precio"] / f["antes"])[:2]
 
 
@@ -185,8 +182,9 @@ def comprobar_manuales():
 
 def main():
     ofertas = []
+    vigilados = json.loads((RAIZ / "datos" / "vigilados.json").read_text(encoding="utf-8"))
     tareas = [("steam", steam)] + [
-        (c, lambda c=c, r=r: tecnologia(c, r)) for c, r in COSAS.items()]
+        (v["id"], lambda v=v: producto(v["id"], v["buscar"])) for v in vigilados if "buscar" in v]
     for nombre, tarea in tareas:
         try:
             nuevas = tarea()
