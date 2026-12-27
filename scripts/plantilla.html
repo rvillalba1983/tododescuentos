@@ -11,32 +11,37 @@
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@300;500&display=swap">
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-<header class="cabecera">
+<header class="cabecera ancho">
   <a class="marca" href="./">Tododescuentos</a>
   <nav aria-label="Secciones"><a href="#top">Top $total</a><a href="#granada">Granada</a><a href="#vigilados">Las $cosas</a></nav>
 </header>
 <main>
-  <div class="entrada">
-    <h1>Los $total mejores descuentos de estos días</h1>
-    <p>Vigilamos $cosas productos, servicios y suscripciones que se usan de verdad y nos quedamos con las $total mejores rebajas.</p>
-    <p class="edicion">Edición del <time datetime="$edicion_iso">$edicion</time>. La próxima sale el $siguiente.</p>
+  <div class="entrada ancho" id="top">
+    <div class="presentacion">
+      <h1>Los $total mejores descuentos de estos días</h1>
+      <p>Vigilamos $cosas productos, servicios y suscripciones que se usan de verdad y nos quedamos con las $total mejores rebajas.</p>
+      <p class="edicion">Edición del <time datetime="$edicion_iso">$edicion</time>. La próxima sale el $siguiente.</p>
+    </div>
+    <ol>
+$primera
+    </ol>
   </div>
-  <ol class="top" id="top">
-$grandes
+  <ol class="medias ancho" start="2">
+$medias
   </ol>
   <h2 class="ancho resto-titulo">Del $desde al $total</h2>
-  <ol class="resto ancho" start="$desde">
+  <ol class="compactas ancho" start="$desde">
 $compactas
   </ol>
   <section class="granada" id="granada">
     <div class="ancho">
       <h2>Descuentos en Granada</h2>
       <p class="intro">Ofertas para la ciudad, el área metropolitana y Sierra Nevada.</p>
-      <ul class="azulejos">
+      <ul class="locales">
 $granada
       </ul>
       <h3 class="siempre-titulo">Gratis o rebajado todo el año</h3>
@@ -56,6 +61,7 @@ $vigilados
     <h2>Cómo elegimos</h2>
     <p>Cada oferta suma puntos por su descuento (60 %), por lo útil que es en el día a día (30 %) y por los euros que ahorra (10 %). Entran como mucho $por_categoria del mismo tipo.</p>
     <p>En los productos comparamos cada precio con el de otras tiendas el mismo día, no con el recomendado por el fabricante, que suele estar inflado. Esa búsqueda se repite cada 3 días; las suscripciones y Granada se repasan cada domingo. Los precios cambian rápido: confírmalos en la tienda antes de comprar.</p>
+    <p>Si una oferta no dice hasta cuándo dura, es que no han anunciado la fecha.</p>
     <p>Esta web no cobra comisión por ningún enlace.</p>
   </section>
 </main>

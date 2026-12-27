@@ -23,10 +23,9 @@ MAX_MANUAL = 14      # las manuales se repasan cada domingo; deja margen si fall
 COSAS = 200          # cuántas cosas debe haber en vigilados.json
 TOTAL = 25           # ofertas en portada
 MINIMO = 15          # con menos, no se publica
-GRANDES = 10         # las primeras llevan cartel grande; el resto van en rejilla
+GRANDES = 10         # las primeras llevan ficha completa; el resto, compacta
 MAX_POR_CATEGORIA = 5
 MIN_DESCUENTO = 20
-COLORES = ["amarillo", "rosa", "verde", "naranja"]
 
 
 def fecha(texto):
@@ -119,41 +118,54 @@ def precios(o):
 
 
 def pie(o):
-    plazo = (f'Hasta el {en_letra(fecha(o["hasta"]), True)}.' if o.get("hasta")
-             else "Sin fecha de fin anunciada.")
+    plazo = f'Hasta el {en_letra(fecha(o["hasta"]), True)}. ' if o.get("hasta") else ""
     condiciones = f'<p class="condiciones">{escape(o["condiciones"])}</p>' if o.get("condiciones") else ""
-    return (f'{condiciones}<p class="plazo">{plazo} Dato de '
-            f'<a href="{escape(o["fuente"])}" rel="noopener">{escape(o["fuente_nombre"])}</a>, '
-            f'comprobado el {en_letra(fecha(o["comprobado"]))}.</p>')
+    return (f'{condiciones}<p class="plazo">{plazo}Comprobado el {en_letra(fecha(o["comprobado"]))} en '
+            f'<a href="{escape(o["fuente"])}" rel="noopener">{escape(o["fuente_nombre"])}</a>.</p>')
 
 
 def atributo_fin(o):
     return f' data-hasta="{o["hasta"]}"' if o.get("hasta") else ""
 
 
+def anillo(o):
+    """Medidor circular: el arco recorrido es el porcentaje de descuento."""
+    return (f'<div class="anillo"><svg viewBox="0 0 100 100" aria-hidden="true">'
+            f'<circle cx="50" cy="50" r="46"/>'
+            f'<circle class="arco" cx="50" cy="50" r="46" pathLength="100" '
+            f'stroke-dasharray="{descuento(o)} 100"/></svg>'
+            f'<span class="rebaja">{cartel(o)}</span></div>')
+
+
+def boton(o):
+    return (f'<a class="boton" href="{escape(o["enlace"])}" rel="noopener">Ver oferta'
+            f'<span class="oculto">: {escape(o["titulo"])}</span></a>')
+
+
 def html_oferta(o, puesto):
-    return f"""<li class="oferta{" compacta" if puesto > GRANDES else ""} {COLORES[(puesto - 1) % 4]}"{atributo_fin(o)}>
-  <div class="cartulina"><span class="puesto"><span class="oculto">Puesto </span>{puesto}</span><span class="rebaja">{cartel(o)}</span></div>
+    clase = "primera" if puesto == 1 else "media" if puesto <= GRANDES else "compacta"
+    return f"""<li class="oferta {clase}"{atributo_fin(o)}>
+  {anillo(o)}
   <div class="ficha">
-    <h3>{escape(o["titulo"])}</h3>
+    <h3><span class="puesto"><span class="oculto">Puesto </span>{puesto}</span> {escape(o["titulo"])}</h3>
     {precios(o)}
     <p>{escape(o["detalle"])}</p>
     {pie(o)}
-    <a class="boton" href="{escape(o["enlace"])}" rel="noopener">Ver oferta<span class="oculto">: {escape(o["titulo"])}</span></a>
+    {boton(o)}
   </div>
 </li>"""
 
 
 def html_granada(o):
-    return f"""<li class="azulejo"{atributo_fin(o)}>
-  <p class="rebaja">{cartel(o)}</p>
-  <div>
+    return f"""<li class="oferta local"{atributo_fin(o)}>
+  <p class="estrella rebaja">{cartel(o)}</p>
+  <div class="ficha">
     <h3>{escape(o["titulo"])}</h3>
     <p class="zona">{escape(o.get("zona", "Granada"))}</p>
     {precios(o)}
     <p>{escape(o["detalle"])}</p>
     {pie(o)}
-    <a class="boton" href="{escape(o["enlace"])}" rel="noopener">Ver oferta<span class="oculto">: {escape(o["titulo"])}</span></a>
+    {boton(o)}
   </div>
 </li>"""
 
@@ -220,7 +232,8 @@ def main():
         total=len(top),
         cosas=len(vigilados),
         por_categoria=MAX_POR_CATEGORIA,
-        grandes="\n".join(html_oferta(o, n) for n, o in enumerate(top[:GRANDES], 1)),
+        primera=html_oferta(top[0], 1),
+        medias="\n".join(html_oferta(o, n) for n, o in enumerate(top[1:GRANDES], 2)),
         desde=GRANDES + 1,
         compactas="\n".join(html_oferta(o, n) for n, o in enumerate(top[GRANDES:], GRANDES + 1)),
         granada="\n".join(map(html_granada, granada)),
