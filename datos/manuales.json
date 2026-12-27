@@ -1,5 +1,4 @@
 {
-  "edicion": "2026-12-27",
   "ofertas": [
     {
       "id": "spotify",
@@ -12,33 +11,28 @@
       "enlace": "https://www.spotify.com/es/premium/",
       "fuente": "https://es.headtopics.com/news/spotify-ofrece-tres-meses-de-premium-gratis-para-escuchar-90862285",
       "fuente_nombre": "CincoDías, vía Head Topics",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-27",
+      "comprobar": {
+        "url": "https://www.spotify.com/es/premium/",
+        "texto": "Prueba 3 meses por 0 €"
+      }
     },
     {
       "id": "audible",
-      "titulo": "3 meses de audiolibros en Audible gratis",
-      "precio": 0,
+      "titulo": "3 meses de audiolibros en Audible",
+      "precio": 2.97,
       "antes": 29.97,
-      "detalle": "Más de 90.000 audiolibros y pódcast.",
-      "condiciones": "Los 3 meses son para clientes de Amazon Prime; para el resto cuestan 0,99 € al mes. Después, 9,99 € al mes.",
+      "detalle": "A 0,99 € al mes en lugar de 9,99 €.",
+      "condiciones": "Después, 9,99 € al mes si no cancelas. Con Amazon Prime puede salirte gratis: míralo con tu cuenta.",
       "hasta": null,
-      "enlace": "https://chollero.es/chollo/vuelve-la-promo-de-amazon-audible-3-meses-gratis-15440",
-      "fuente": "https://chollero.es/chollo/vuelve-la-promo-de-amazon-audible-3-meses-gratis-15440",
-      "fuente_nombre": "Chollero",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "router",
-      "titulo": "Router MSI Radix AXE6600 con wifi 6E",
-      "precio": 79.99,
-      "antes": 290.21,
-      "detalle": "Triple banda, en Amazon. Mínimo histórico.",
-      "condiciones": "El precio de antes es la media histórica en Amazon.",
-      "hasta": null,
-      "enlace": "https://chollero.es/chollo/router-gaming-msi-radix-axe6600-wifi-6e-tri-band-hasta-6600-mbps-20737",
-      "fuente": "https://chollero.es/chollo/router-gaming-msi-radix-axe6600-wifi-6e-tri-band-hasta-6600-mbps-20737",
-      "fuente_nombre": "Chollero",
-      "comprobado": "2026-12-27"
+      "enlace": "https://www.audible.es/",
+      "fuente": "https://www.audible.es/",
+      "fuente_nombre": "Audible",
+      "comprobado": "2026-12-27",
+      "comprobar": {
+        "url": "https://www.audible.es/",
+        "texto": "0,99 € al mes durante los primeros 3 meses"
+      }
     },
     {
       "id": "vpn",
@@ -54,19 +48,6 @@
       "comprobado": "2026-12-27"
     },
     {
-      "id": "steam",
-      "titulo": "Grand Theft Auto V Enhanced en Steam",
-      "precio": 12.99,
-      "antes": 44.79,
-      "detalle": "Un ejemplo de las rebajas de invierno, con cientos de juegos rebajados.",
-      "condiciones": "Incluye la tarjeta Great White Shark. El precio de antes está calculado a partir del 71 % de rebaja.",
-      "hasta": "2027-01-04",
-      "enlace": "https://store.steampowered.com/",
-      "fuente": "https://vandal.elespanol.com/reportaje/cuando-son-las-proximas-rebajas-de-steam-en-2020-fechas-y-predicciones",
-      "fuente_nombre": "Vandal",
-      "comprobado": "2026-12-27"
-    },
-    {
       "id": "coursera",
       "titulo": "Coursera Plus, primer año",
       "precio": 171,
@@ -77,59 +58,11 @@
       "enlace": "https://www.coursera.org/courseraplus",
       "fuente": "https://www.aieatingtheworld.com/articles/coursera-plus-discount",
       "fuente_nombre": "AI Eating the World",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "cocina",
-      "titulo": "Cafetera Ninja Luxe Café Mini Plus",
-      "precio": 249,
-      "antes": 445.29,
-      "detalle": "Con molinillo integrado, en MediaMarkt y con envío gratis. Mínimo histórico.",
-      "condiciones": "El precio de antes es la media histórica.",
-      "hasta": null,
-      "enlace": "https://chollero.es/chollo/cafetera-ninja-luxe-cafe-mini-plus-1650w-1-taza-250g-cafe-grano-molinillo-integrado-platanegro-20722",
-      "fuente": "https://chollero.es/chollo/cafetera-ninja-luxe-cafe-mini-plus-1650w-1-taza-250g-cafe-grano-molinillo-integrado-platanegro-20722",
-      "fuente_nombre": "Chollero",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "auriculares",
-      "titulo": "Auriculares Beats Solo 4",
-      "precio": 109,
-      "antes": 178.86,
-      "detalle": "50 horas de batería, en Amazon y MediaMarkt. Mínimo histórico.",
-      "condiciones": "El precio de antes es el habitual en Carrefour.",
-      "hasta": null,
-      "enlace": "https://soydechollos.com/productos/auriculares-inalambricos-beats-solo-4-supraaurales-bluetooth-50h-auton-bd70b864-1cd4-4135-9604-dae4a0a30d20",
-      "fuente": "https://soydechollos.com/productos/auriculares-inalambricos-beats-solo-4-supraaurales-bluetooth-50h-auton-bd70b864-1cd4-4135-9604-dae4a0a30d20",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "ereader",
-      "titulo": "Kindle Colorsoft",
-      "precio": 164,
-      "antes": 250.95,
-      "detalle": "El Kindle con pantalla en color, en Amazon. Mínimo histórico.",
-      "condiciones": "El precio de antes es la media histórica en Amazon.",
-      "hasta": null,
-      "enlace": "https://chollero.es/chollo/lector-electronico-amazon-kindle-colorsoft-20729",
-      "fuente": "https://chollero.es/chollo/lector-electronico-amazon-kindle-colorsoft-20729",
-      "fuente_nombre": "Chollero",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "tele",
-      "titulo": "Televisor TCL 55C7L de 55 pulgadas",
-      "precio": 699,
-      "antes": 929,
-      "detalle": "Pantalla Mini LED.",
-      "condiciones": null,
-      "hasta": null,
-      "enlace": "https://www.euribor.com.es/2026/12/10/ofertas-de-la-semana-8-chollos-en-auriculares-robots-y-tvs-diciembre-2026/",
-      "fuente": "https://www.euribor.com.es/2026/12/10/ofertas-de-la-semana-8-chollos-en-auriculares-robots-y-tvs-diciembre-2026/",
-      "fuente_nombre": "Euribor.com.es",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-27",
+      "comprobar": {
+        "url": "https://www.coursera.org/courseraplus",
+        "texto": "Offer ends February 2, 2027"
+      }
     },
     {
       "id": "canva",
