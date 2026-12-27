@@ -1,0 +1,12 @@
+name: Sondeo de fuentes
+on:
+  push:
+    branches: [prueba-fuentes]
+permissions:
+  contents: read
+jobs:
+  sondeo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sondeo.py
