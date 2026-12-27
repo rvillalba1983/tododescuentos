@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
-"""Valida datos/candidatas.json, calcula el top 10 y genera index.html.
+"""Une las ofertas manuales y automáticas, calcula el top 10 y genera index.html.
 
 Uso: python3 scripts/construir.py          (genera la web)
-     python3 scripts/construir.py --probar (solo valida y muestra el ranking)
+     python3 scripts/construir.py --probar (solo valida, con fecha de hoy, y muestra el ranking)
 """
 import json
 import re
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from html import escape
 from pathlib import Path
 from string import Template
+from zoneinfo import ZoneInfo
 
 RAIZ = Path(__file__).resolve().parent.parent
-# Días del mes en que se actualiza. Debe coincidir con la tarea programada.
+# Días del mes en que se actualiza. Debe coincidir con .github/workflows/actualizar.yml.
 DIAS = range(3, 31, 3)
 MESES = ("enero febrero marzo abril mayo junio julio agosto septiembre "
          "octubre noviembre diciembre").split()
-MAX_ANTIGUEDAD = 3   # días desde la última comprobación de una oferta
+MAX_AUTOMATICA = 3   # días desde la última comprobación de una oferta
+MAX_MANUAL = 35      # las manuales se repasan una vez al mes
 MAX_POR_CATEGORIA = 4
 MIN_DESCUENTO = 20
 COLORES = ["amarillo", "rosa", "verde", "naranja"]
@@ -55,7 +57,7 @@ def siguiente(d):
     return d
 
 
-def revisar(o, edicion, errores):
+def revisar(o, edicion, errores, max_dias=MAX_MANUAL):
     """Anota los datos incorrectos y dice si la oferta sigue siendo publicable."""
     nombre = o.get("titulo", "(sin título)")
     antes = len(errores)
@@ -72,18 +74,20 @@ def revisar(o, edicion, errores):
         return False
     if o.get("hasta") and fecha(o["hasta"]) < edicion:
         return False
-    return 0 <= (edicion - fecha(o["comprobado"])).days <= MAX_ANTIGUEDAD
+    return 0 <= (edicion - fecha(o["comprobado"])).days <= max_dias
 
 
-def elegir(datos, vigilados, edicion, errores):
-    mejores = {}
-    for o in datos["ofertas"]:
+def elegir(ofertas, vigilados, edicion, errores):
+    """Una oferta por cosa y con tope por categoría; si no llegan a 10, relaja el tope."""
+    mejores, validas = {}, []
+    for o in ofertas:
         if o.get("id") not in vigilados:
             errores.append(f"{o.get('titulo')}: «{o.get('id')}» no está en vigilados.json")
             continue
-        if not revisar(o, edicion, errores) or descuento(o) < MIN_DESCUENTO:
+        if not revisar(o, edicion, errores, o.get("max_dias", MAX_MANUAL)) or descuento(o) < MIN_DESCUENTO:
             continue
         o["puntos"] = puntos(o, vigilados[o["id"]])
+        validas.append(o)
         if o["id"] not in mejores or o["puntos"] > mejores[o["id"]]["puntos"]:
             mejores[o["id"]] = o
     top, usadas = [], {}
@@ -92,7 +96,9 @@ def elegir(datos, vigilados, edicion, errores):
         if usadas.get(categoria, 0) < MAX_POR_CATEGORIA and len(top) < 10:
             usadas[categoria] = usadas.get(categoria, 0) + 1
             top.append(o)
-    return top, mejores
+    resto = sorted((o for o in validas if o not in top), key=lambda x: -x["puntos"])
+    top += resto[:10 - len(top)]
+    return sorted(top, key=lambda x: -x["puntos"]), mejores
 
 
 def cartel(o):
@@ -167,24 +173,31 @@ def html_vigilados(vigilados, con_oferta):
 def main():
     leer = lambda f: json.loads((RAIZ / "datos" / f).read_text(encoding="utf-8"))
     vigilados = {v["id"]: v for v in leer("vigilados.json")}
-    datos = leer("candidatas.json")
-    edicion, errores = fecha(datos["edicion"]), []
+    datos, auto = leer("manuales.json"), leer("automaticas.json")
+    probar = "--probar" in sys.argv
+    edicion = datetime.now(ZoneInfo("Europe/Madrid")).date() if probar else fecha(auto["fecha"])
+    errores = []
+    # La recogida confirma o retira las ofertas manuales que llevan «comprobar».
+    manuales = [o | {"comprobado": max(o["comprobado"], auto["confirmadas"].get(o["id"], ""))}
+                for o in datos["ofertas"] if o["id"] not in auto["retiradas"]
+                or o["comprobado"] > auto["fecha"]]
+    automaticas = [o | {"max_dias": MAX_AUTOMATICA} for o in auto["ofertas"]]
     if len(vigilados) != 50:
         errores.append(f"vigilados.json debe tener 50 cosas y tiene {len(vigilados)}")
 
-    top, mejores = elegir(datos, vigilados, edicion, errores)
+    top, mejores = elegir(manuales + automaticas, vigilados, edicion, errores)
     granada = [o for o in datos["granada"] if revisar(o, edicion, errores)]
     granada.sort(key=lambda o: -descuento(o))
     if len(top) < 10:
         errores.append(f"Solo hay {len(top)} ofertas válidas para el top; hacen falta 10")
     if len(granada) < 3:
-        errores.append(f"Solo hay {len(granada)} ofertas válidas de Granada; hacen falta 3")
+        print(f"AVISO: solo hay {len(granada)} ofertas vigentes de Granada; toca repaso manual")
 
     for n, o in enumerate(top, 1):
         print(f"{n:2}. {o['puntos']:5}  {cartel(o):>7}  {o['titulo']}")
     if errores:
         sys.exit("\nNo se genera la web:\n- " + "\n- ".join(errores))
-    if "--probar" in sys.argv:
+    if probar:
         return
 
     plantilla = Template((RAIZ / "scripts" / "plantilla.html").read_text(encoding="utf-8"))
