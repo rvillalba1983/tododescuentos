@@ -21,7 +21,7 @@ HOY = datetime.now(MADRID).date().isoformat()
 AGENTE = ("Mozilla/5.0 (compatible; TododescuentosBot/1.0; "
           "+https://github.com/rvillalba1983/tododescuentos)")
 RADAR = "https://soydechollos.com"
-FICHAS_POR_COSA = 4    # páginas de producto que se abren como mucho por cosa
+FICHAS_POR_COSA = 3    # páginas de producto que se abren como mucho por cosa
 DESCUENTO_MINIMO = 20  # por debajo, ni se abre la ficha ni se guarda la oferta
 MARGEN_MINIMO = 1.15   # hasta un 15 % por encima del precio más bajo registrado
 USADO = re.compile(r"reacondicionad|segunda mano|usado|renewed|refurbish|versi[oó]n usa", re.I)
@@ -44,9 +44,14 @@ def nombre_corto(nombre):
     corto = trozos[0]
     if not re.search(r"\d", corto) and len(trozos) > 1:
         corto += " " + trozos[1]
-    if len(corto) > 70:
-        corto = corto[:70].rsplit(" ", 1)[0]
-    return corto.rstrip(" .:;,")
+    corto = re.split(r"\s+que\s+", corto)[0]
+    if len(corto) > 62:
+        corto = corto[:62].rsplit(" ", 1)[0]
+        # No acabar en «con», «de» o un número suelto tras el corte.
+        corto = re.sub(r"(\s+(y|o|a|con|de|del|el|la|los|las|para|en|sin|por|\d+))+$", "", corto, flags=re.I)
+    if sum(c.isupper() for c in corto) > 0.7 * sum(c.isalpha() for c in corto) and len(corto) > 15:
+        corto = corto.capitalize()
+    return corto.rstrip(" .:;,/")
 
 
 def productos(categoria, cache={}):
@@ -90,7 +95,7 @@ def ficha(cosa, p):
     for o in dato.get("offers", {}).get("offers", []):
         if (o.get("availability", "").endswith("InStock") and o.get("priceCurrency") == "EUR"
                 and o.get("itemCondition", "NewCondition").endswith("NewCondition")):
-            tienda = o["seller"]["name"].replace(" Supermercado Online", "").replace(" España", "")
+            tienda = o["seller"]["name"].replace(" Supermercado Online", "").replace(" España", "").split(" | ")[0]
             precio = float(o["price"])
             if tienda not in por_tienda or precio < por_tienda[tienda][0]:
                 por_tienda[tienda] = (precio, o.get("url", ""))
@@ -107,7 +112,7 @@ def ficha(cosa, p):
     return {
         "id": cosa, "titulo": nombre_corto(p["nombre"]), "precio": precio, "antes": antes,
         "detalle": detalle,
-        "condiciones": f"El precio de antes es el precio medio (mediana) en otras {len(otras)} tiendas.",
+        "condiciones": f"El precio de antes es el precio medio de otras {len(otras)} tiendas.",
         "hasta": None, "enlace": enlace if enlace.startswith("https://") else url,
         "fuente": url, "fuente_nombre": "Soydechollos", "comprobado": HOY,
     }

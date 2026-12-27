@@ -52,15 +52,22 @@ h2 { font-size: clamp(1.7rem, 4.5vw, 2.6rem); }
 .boton { display: inline-block; margin-top: .8rem; padding: .5rem 1.1rem; background: var(--negro); color: #fff; font-weight: 600; text-decoration: none; }
 .boton:hover { background: var(--cobalto); }
 
-.oferta:first-child { grid-template-columns: minmax(0, 26rem) 1fr; gap: 3rem; padding-block: 0 2.5rem; }
-.oferta:first-child .cartulina { clip-path: var(--estrella); aspect-ratio: 1; rotate: -6deg; }
-.oferta:first-child .rebaja { font-size: clamp(3rem, 7.5vw, 5rem); }
-.oferta:first-child .puesto { top: 21%; left: 0; right: 0; text-align: center; font-size: 1.8rem; }
-.oferta:first-child h3 { font-size: clamp(1.7rem, 4vw, 2.4rem); }
-.oferta:first-child .precio strong { font-size: 2.2rem; }
+.top .oferta:first-child { grid-template-columns: minmax(0, 26rem) 1fr; gap: 3rem; padding-block: 0 2.5rem; }
+.top .oferta:first-child .cartulina { clip-path: var(--estrella); aspect-ratio: 1; rotate: -6deg; }
+.top .oferta:first-child .rebaja { font-size: clamp(3rem, 7.5vw, 5rem); }
+.top .oferta:first-child .puesto { top: 21%; left: 0; right: 0; text-align: center; font-size: 1.8rem; }
+.top .oferta:first-child h3 { font-size: clamp(1.7rem, 4vw, 2.4rem); }
+.top .oferta:first-child .precio strong { font-size: 2.2rem; }
+.resto-titulo { margin-top: 2rem; }
+.resto { margin-top: 1.75rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr)); gap: 2.75rem 2.25rem; }
+.resto .oferta { display: block; padding: 0; }
+.resto .cartulina { min-height: 5rem; margin-bottom: 1rem; }
+.resto .oferta .rebaja { font-size: 2rem; }
+.resto .ficha h3 { font-size: 1.2rem; overflow-wrap: anywhere; }
+
 .terminada { opacity: .6; }
 .oferta.terminada .cartulina { background: #ddd; }
-.oferta.terminada .rebaja, .oferta.terminada:first-child .rebaja { font-size: 1.7rem; }
+.oferta.terminada .rebaja, .top .oferta.terminada:first-child .rebaja { font-size: 1.7rem; }
 
 .granada { margin-top: 3rem; padding-block: 4rem; background: var(--loza); color: var(--cobalto); border-block: 14px solid var(--cobalto); }
 .intro { margin-top: .6rem; max-width: 62ch; }
@@ -78,18 +85,20 @@ h2 { font-size: clamp(1.7rem, 4.5vw, 2.6rem); }
 .siempre h4 { font-size: 1.05rem; font-weight: 800; }
 
 .vigilados { padding-block: 4rem 3rem; }
-.grupos { margin-top: 2rem; columns: 3 16rem; column-gap: 3rem; }
-.grupos section { break-inside: avoid; margin-bottom: 2rem; }
-.grupos h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: .3rem; }
+.grupos { margin-top: 2rem; columns: 3 17rem; column-gap: 3rem; }
+.grupos details { break-inside: avoid; margin-bottom: 1.5rem; }
+.grupos summary { font-size: 1.1rem; font-weight: 800; line-height: 1.3; cursor: pointer; }
+.grupos summary span { display: block; font-size: .95rem; font-weight: 400; color: var(--gris); }
+.grupos ul { margin-top: .4rem; }
 .grupos li { padding-block: .15rem; }
 .grupos b { background: var(--amarillo); padding: .05rem .4rem; font-weight: 800; white-space: nowrap; }
 .metodo { padding-bottom: 5rem; }
 .metodo p { max-width: 65ch; margin-top: .9rem; }
 
 @media (max-width: 48rem) {
-  .oferta, .oferta:first-child { grid-template-columns: 1fr; gap: 1.1rem; }
+  .oferta, .top .oferta:first-child { grid-template-columns: 1fr; gap: 1.1rem; }
   .cartulina { min-height: 6.5rem; width: 14rem; }
-  .oferta:first-child .cartulina { width: min(100%, 21rem); margin-inline: auto; }
+  .top .oferta:first-child .cartulina { width: min(100%, 21rem); margin-inline: auto; }
   .azulejos { grid-template-columns: 1fr; }
   .azulejo { grid-template-columns: 1fr; }
 }

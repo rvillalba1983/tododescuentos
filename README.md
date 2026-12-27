@@ -1,6 +1,6 @@
 # Tododescuentos
 
-Los 10 mejores descuentos entre 50 productos, servicios y suscripciones, con una sección para Granada. Se renueva cada 3 días.
+Los 25 mejores descuentos entre 200 productos, servicios y suscripciones, con una sección para Granada. Se renueva cada 3 días.
 
 **Web:** https://rvillalba1983.github.io/tododescuentos/
 

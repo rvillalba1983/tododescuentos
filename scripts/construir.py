@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Une las ofertas manuales y automáticas, calcula el top 10 y genera index.html.
+"""Une las ofertas manuales y automáticas, calcula el top 25 y genera index.html.
 
 Uso: python3 scripts/construir.py          (genera la web)
      python3 scripts/construir.py --probar (solo valida, con fecha de hoy, y muestra el ranking)
@@ -20,7 +20,11 @@ MESES = ("enero febrero marzo abril mayo junio julio agosto septiembre "
          "octubre noviembre diciembre").split()
 MAX_AUTOMATICA = 3   # días desde la última comprobación de una oferta
 MAX_MANUAL = 14      # las manuales se repasan cada domingo; deja margen si falla uno
-MAX_POR_CATEGORIA = 4
+COSAS = 200          # cuántas cosas debe haber en vigilados.json
+TOTAL = 25           # ofertas en portada
+MINIMO = 15          # con menos, no se publica
+GRANDES = 10         # las primeras llevan cartel grande; el resto van en rejilla
+MAX_POR_CATEGORIA = 5
 MIN_DESCUENTO = 20
 COLORES = ["amarillo", "rosa", "verde", "naranja"]
 
@@ -78,9 +82,11 @@ def revisar(o, edicion, errores, max_dias=MAX_MANUAL):
 
 
 def elegir(ofertas, vigilados, edicion, errores):
-    """Una oferta por cosa y con tope por categoría; si no llegan a 10, relaja el tope."""
-    mejores, validas = {}, []
+    """Una oferta por cosa y con tope por categoría; si no llegan a TOTAL, relaja el tope."""
+    mejores, validas, fuentes = {}, [], set()
     for o in ofertas:
+        if o["fuente"] in fuentes:  # el mismo producto puede encajar en dos cosas
+            continue
         if o.get("id") not in vigilados:
             errores.append(f"{o.get('titulo')}: «{o.get('id')}» no está en vigilados.json")
             continue
@@ -88,16 +94,17 @@ def elegir(ofertas, vigilados, edicion, errores):
             continue
         o["puntos"] = puntos(o, vigilados[o["id"]])
         validas.append(o)
+        fuentes.add(o["fuente"])
         if o["id"] not in mejores or o["puntos"] > mejores[o["id"]]["puntos"]:
             mejores[o["id"]] = o
     top, usadas = [], {}
     for o in sorted(mejores.values(), key=lambda x: -x["puntos"]):
         categoria = vigilados[o["id"]]["categoria"]
-        if usadas.get(categoria, 0) < MAX_POR_CATEGORIA and len(top) < 10:
+        if usadas.get(categoria, 0) < MAX_POR_CATEGORIA and len(top) < TOTAL:
             usadas[categoria] = usadas.get(categoria, 0) + 1
             top.append(o)
     resto = sorted((o for o in validas if o not in top), key=lambda x: -x["puntos"])
-    top += resto[:10 - len(top)]
+    top += resto[:TOTAL - len(top)]
     return sorted(top, key=lambda x: -x["puntos"]), mejores
 
 
@@ -125,7 +132,7 @@ def atributo_fin(o):
 
 
 def html_oferta(o, puesto):
-    return f"""<li class="oferta {COLORES[(puesto - 1) % 4]}"{atributo_fin(o)}>
+    return f"""<li class="oferta{" compacta" if puesto > GRANDES else ""} {COLORES[(puesto - 1) % 4]}"{atributo_fin(o)}>
   <div class="cartulina"><span class="puesto"><span class="oculto">Puesto </span>{puesto}</span><span class="rebaja">{cartel(o)}</span></div>
   <div class="ficha">
     <h3>{escape(o["titulo"])}</h3>
@@ -166,7 +173,10 @@ def html_vigilados(vigilados, con_oferta):
             f'<li>{escape(v["nombre"])}'
             + (f' <b>{cartel(con_oferta[v["id"]])}</b>' if v["id"] in con_oferta else "")
             + "</li>" for v in cosas)
-        partes.append(f"<section><h3>{escape(categoria)}</h3><ul>{filas}</ul></section>")
+        n = sum(v["id"] in con_oferta for v in cosas)
+        cuantas = f"{len(cosas)} cosas" + (f", {n} con oferta" if n else "")
+        partes.append(f"<details{' open' if n else ''}><summary>{escape(categoria)} "
+                      f"<span>{cuantas}</span></summary><ul>{filas}</ul></details>")
     return "\n".join(partes)
 
 
@@ -182,14 +192,16 @@ def main():
                 for o in datos["ofertas"] if o["id"] not in auto["retiradas"]
                 or o["comprobado"] > auto["fecha"]]
     automaticas = [o | {"max_dias": MAX_AUTOMATICA} for o in auto["ofertas"]]
-    if len(vigilados) != 50:
-        errores.append(f"vigilados.json debe tener 50 cosas y tiene {len(vigilados)}")
+    if len(vigilados) != COSAS:
+        errores.append(f"vigilados.json debe tener {COSAS} cosas y tiene {len(vigilados)}")
 
     top, mejores = elegir(manuales + automaticas, vigilados, edicion, errores)
     granada = [o for o in datos["granada"] if revisar(o, edicion, errores)]
     granada.sort(key=lambda o: -descuento(o))
-    if len(top) < 10:
-        errores.append(f"Solo hay {len(top)} ofertas válidas para el top; hacen falta 10")
+    if len(top) < MINIMO:
+        errores.append(f"Solo hay {len(top)} ofertas válidas; hacen falta al menos {MINIMO}")
+    elif len(top) < TOTAL:
+        print(f"AVISO: solo hay {len(top)} ofertas válidas de {TOTAL}")
     if len(granada) < 3:
         print(f"AVISO: solo hay {len(granada)} ofertas vigentes de Granada; toca repaso manual")
 
@@ -205,7 +217,12 @@ def main():
         edicion=en_letra(edicion, True),
         edicion_iso=edicion.isoformat(),
         siguiente=en_letra(siguiente(edicion)),
-        top="\n".join(html_oferta(o, n) for n, o in enumerate(top, 1)),
+        total=len(top),
+        cosas=len(vigilados),
+        por_categoria=MAX_POR_CATEGORIA,
+        grandes="\n".join(html_oferta(o, n) for n, o in enumerate(top[:GRANDES], 1)),
+        desde=GRANDES + 1,
+        compactas="\n".join(html_oferta(o, n) for n, o in enumerate(top[GRANDES:], GRANDES + 1)),
         granada="\n".join(map(html_granada, granada)),
         granada_siempre="\n".join(map(html_siempre, datos["granada_siempre"])),
         vigilados=html_vigilados(vigilados, mejores),

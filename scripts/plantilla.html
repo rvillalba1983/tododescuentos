@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tododescuentos: los 10 mejores descuentos, cada 3 días</title>
-<meta name="description" content="Los 10 mejores descuentos entre 50 productos, servicios y suscripciones, con una sección para Granada. Edición del $edicion.">
+<title>Tododescuentos: los $total mejores descuentos, cada 3 días</title>
+<meta name="description" content="Los $total mejores descuentos entre $cosas productos, servicios y suscripciones, con una sección para Granada. Edición del $edicion.">
 <meta property="og:title" content="Tododescuentos">
-<meta property="og:description" content="Los 10 mejores descuentos, renovados cada 3 días. Con sección de Granada.">
+<meta property="og:description" content="Los $total mejores descuentos, renovados cada 3 días. Con sección de Granada.">
 <meta property="og:url" content="https://rvillalba1983.github.io/tododescuentos/">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,16 +17,20 @@
 <body>
 <header class="cabecera">
   <a class="marca" href="./">Tododescuentos</a>
-  <nav aria-label="Secciones"><a href="#top">Top 10</a><a href="#granada">Granada</a><a href="#vigilados">Las 50</a></nav>
+  <nav aria-label="Secciones"><a href="#top">Top $total</a><a href="#granada">Granada</a><a href="#vigilados">Las $cosas</a></nav>
 </header>
 <main>
   <div class="entrada">
-    <h1>Los 10 mejores descuentos de estos días</h1>
-    <p>Vigilamos 50 productos, servicios y suscripciones que se usan de verdad y nos quedamos con las 10 mejores rebajas.</p>
+    <h1>Los $total mejores descuentos de estos días</h1>
+    <p>Vigilamos $cosas productos, servicios y suscripciones que se usan de verdad y nos quedamos con las $total mejores rebajas.</p>
     <p class="edicion">Edición del <time datetime="$edicion_iso">$edicion</time>. La próxima sale el $siguiente.</p>
   </div>
   <ol class="top" id="top">
-$top
+$grandes
+  </ol>
+  <h2 class="ancho resto-titulo">Del $desde al $total</h2>
+  <ol class="resto ancho" start="$desde">
+$compactas
   </ol>
   <section class="granada" id="granada">
     <div class="ancho">
@@ -42,16 +46,16 @@ $granada_siempre
     </div>
   </section>
   <section class="vigilados ancho" id="vigilados">
-    <h2>Las 50 cosas que vigilamos</h2>
-    <p class="intro">Las que llevan un porcentaje tienen una oferta comprobada en esta edición. En las demás no hemos encontrado ninguna que podamos confirmar.</p>
+    <h2>Las $cosas cosas que vigilamos</h2>
+    <p class="intro">Las que llevan un porcentaje tienen una oferta comprobada en esta edición. Las demás siguen en vigilancia, pero ahora no tienen ninguna confirmada.</p>
     <div class="grupos">
 $vigilados
     </div>
   </section>
   <section class="metodo ancho">
     <h2>Cómo elegimos</h2>
-    <p>Cada oferta suma puntos por su descuento (60 %), por lo útil que es en el día a día (30 %) y por los euros que ahorra (10 %). Entran como mucho cuatro del mismo tipo.</p>
-    <p>En tecnología y casa comparamos cada precio con el de otras tiendas el mismo día, no con el recomendado por el fabricante, que suele estar inflado. Esa búsqueda se repite cada 3 días; las suscripciones y Granada se repasan cada domingo. Los precios cambian rápido: confírmalos en la tienda antes de comprar.</p>
+    <p>Cada oferta suma puntos por su descuento (60 %), por lo útil que es en el día a día (30 %) y por los euros que ahorra (10 %). Entran como mucho $por_categoria del mismo tipo.</p>
+    <p>En los productos comparamos cada precio con el de otras tiendas el mismo día, no con el recomendado por el fabricante, que suele estar inflado. Esa búsqueda se repite cada 3 días; las suscripciones y Granada se repasan cada domingo. Los precios cambian rápido: confírmalos en la tienda antes de comprar.</p>
     <p>Esta web no cobra comisión por ningún enlace.</p>
   </section>
 </main>
