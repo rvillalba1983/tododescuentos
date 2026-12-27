@@ -5,7 +5,7 @@
 3. Busca también para la provincia de Granada (ciudad, área metropolitana, Sierra Nevada, Costa Tropical): transporte, ocio, cultura, spas, restaurantes, esquí. Fuentes: groupon.es/ofertas/granada/spa, granadadirect.com, turismo.granada.org, hoygranada.app, ahoragranada.com, BOJA. Revisa `granada_siempre` si algo ha cambiado.
 4. Reescribe `datos/candidatas.json` con el mismo formato: 12 a 20 ofertas y al menos 4 de Granada, variadas. Pon en `comprobado` la fecha en que has abierto la fuente, solo si la has abierto de verdad.
 5. Ejecuta `python3 scripts/construir.py`. Si falla, corrige los datos, nunca las comprobaciones.
-6. Revisa que solo han cambiado `datos/candidatas.json` e `index.html`, haz commit («Edición del <fecha>») y sube a `main`. Comprueba con `gh api repos/rvillalba1983/tododescuentos/pages/builds/latest` que se ha publicado.
+6. Revisa que solo han cambiado `datos/candidatas.json` e `index.html`, haz commit («Edición del <fecha>») y sube a `main`. Pasados un par de minutos, comprueba con `curl -s https://rvillalba1983.github.io/tododescuentos/ | grep 'Edición del'` que sale la fecha nueva.
 
 ## Reglas de los datos
 
