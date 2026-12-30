@@ -1,6 +1,19 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-30",
   "ofertas": [
+    {
+      "id": "steam",
+      "titulo": "Hogwarts Legacy en Steam",
+      "precio": 5.99,
+      "antes": 59.99,
+      "detalle": "Juego para PC, entre los destacados de la tienda.",
+      "condiciones": null,
+      "hasta": "2027-01-04",
+      "enlace": "https://store.steampowered.com/app/990080/",
+      "fuente": "https://store.steampowered.com/app/990080/",
+      "fuente_nombre": "Steam",
+      "comprobado": "2026-12-30"
+    },
     {
       "id": "steam",
       "titulo": "Red Dead Redemption 2 en Steam",
@@ -12,33 +25,7 @@
       "enlace": "https://store.steampowered.com/app/1174180/",
       "fuente": "https://store.steampowered.com/app/1174180/",
       "fuente_nombre": "Steam",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "steam",
-      "titulo": "Cyberpunk 2077 en Steam",
-      "precio": 17.99,
-      "antes": 59.99,
-      "detalle": "Juego para PC, entre los destacados de la tienda.",
-      "condiciones": null,
-      "hasta": "2027-01-04",
-      "enlace": "https://store.steampowered.com/app/1091500/",
-      "fuente": "https://store.steampowered.com/app/1091500/",
-      "fuente_nombre": "Steam",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "mando",
-      "titulo": "Mando PowerA Advantage para Nintendo Switch 2 cable USB 3 m",
-      "precio": 15.95,
-      "antes": 20.43,
-      "detalle": "En Coolmod. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.coolmod.com/powera-negro-avanzado-wired-para-nintendo-switch-2/",
-      "fuente": "https://soydechollos.com/productos/mando-powera-advantage-para-nintendo-switch-2-cable-usb-3-m-negro-boto-5e81cb94-0ce8-4d94-a719-83dfad290f1e",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "juegops5",
@@ -51,46 +38,33 @@
       "enlace": "https://www.mediamarkt.es/es/product/_ps5-star-wars-jedi-survivor-1545601.html",
       "fuente": "https://soydechollos.com/productos/star-wars-jedi-survivor-ps5-nuevo-precintado-pal-espana-454feab2-e25f-4abe-b3a6-25602eaec75c",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "juegops5",
-      "titulo": "Battlefield 6 PS5",
-      "precio": 19.99,
-      "antes": 24.99,
-      "detalle": "En PcComponentes.",
-      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.pccomponentes.com/battlefield-6-ps5",
-      "fuente": "https://soydechollos.com/productos/battlefield-6-ps5-318bedb0-ff72-4f3f-8adc-442dbf04a381",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "juegoswitch",
       "titulo": "Meridiem Games Hollow Knight Nintendo Switch",
       "precio": 20.5,
-      "antes": 33.99,
-      "detalle": "En MediaMarkt. Es el precio más bajo registrado.",
+      "antes": 30.49,
+      "detalle": "En Amazon. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
       "hasta": null,
-      "enlace": "https://www.mediamarkt.es/es/product/_nintendo-switch-hollow-knight-1449164.html",
+      "enlace": "https://www.amazon.es/dp/B07P6QCPS8",
       "fuente": "https://soydechollos.com/productos/hollow-knight-nintendo-switch-d68e7340-573d-4148-b377-1a1e7e7d7906",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "cascosgaming",
       "titulo": "JBL Quantum 100 Auriculares Gaming Multiplataforma Negro",
       "precio": 24.99,
-      "antes": 39.49,
+      "antes": 42.9,
       "detalle": "En Amazon. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
+      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
       "hasta": null,
       "enlace": "https://www.amazon.es/dp/B083X24CFF",
       "fuente": "https://soydechollos.com/productos/jbl-quantum-100-auriculares-gaming-multiplataforma-negro-36f7f979-dc6b-429e-9172-d1a623b46740",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "cascosgaming",
@@ -103,85 +77,98 @@
       "enlace": "https://www.coolmod.com/corsair-hs65-wireless-7-1-negro/",
       "fuente": "https://soydechollos.com/productos/corsair-hs65-wireless-v2-auriculares-gaming-inalambricos-7-1-negros-070d0896-3130-4ced-b957-a0d300883ac6",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "sillagaming",
       "titulo": "Razer Enki Silla Gaming Negro/Verde",
       "precio": 349.0,
-      "antes": 620.84,
+      "antes": 620.62,
       "detalle": "En El Corte Ingles. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
       "hasta": null,
       "enlace": "https://www.elcorteingles.es/electronica/A52880465-8886419354109-pr-silla-gaming-razer-enki-negro-verde-negro-verde/",
       "fuente": "https://soydechollos.com/productos/razer-enki-silla-gaming-negro-verde-9b2ef289-6858-4f30-a461-9f644f868bff",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "auriculares",
       "titulo": "Shokz Openfit Air",
       "precio": 69.99,
-      "antes": 87.49,
+      "antes": 97.94,
       "detalle": "En MediaMarkt.",
       "condiciones": "El precio de antes es el precio medio de otras 7 tiendas.",
       "hasta": null,
       "enlace": "https://www.mediamarkt.es/es/product/_auriculares-conduccion-de-aire-shokz-openfit-air-intraurales-bluetooth-ip54-28h-autonomia-negro-1583412.html",
       "fuente": "https://soydechollos.com/productos/shokz-openfit-air-auriculares-open-ear-bluetooth-negros-82a4d78c-4000-4966-8784-dfae5d986840",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "reloj",
-      "titulo": "Samsung Galaxy Watch8",
-      "precio": 179.0,
-      "antes": 235.51,
-      "detalle": "En MediaMarkt. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
+      "titulo": "Garmin Fenix 8",
+      "precio": 649.99,
+      "antes": 1194.7,
+      "detalle": "En El Corte Ingles.",
+      "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
       "hasta": null,
-      "enlace": "https://www.mediamarkt.es/es/product/_smartwatch-samsung-galaxy-watch8-bt-40-mm-131-exynos-w1000-32-gb-2-gb-ram-325-mah-android-plata-1602842.html",
-      "fuente": "https://soydechollos.com/productos/samsung-galaxy-watch8-bluetooth-40mm-con-galaxy-ai-plateado-43078d51-a446-47e0-922e-984cd3215a98",
+      "enlace": "https://www.elcorteingles.es/deportes/A52638597-0753759338084-pr-reloj-smartwatch-fenix-8-47mm-zafiro-amoled-garmin/",
+      "fuente": "https://soydechollos.com/productos/garmin-fenix-8-gps-wifi-47mm-amoled-sapphire-titanio-naranja-unisex-re-2b9508a0-7258-4672-bf9f-4ee88bfc4d66",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "reloj",
+      "titulo": "Samsung Galaxy Watch 8 Classic",
+      "precio": 252.29,
+      "antes": 449.0,
+      "detalle": "En PcComponentes.",
+      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.pccomponentes.com/samsung-galaxy-watch8-classic-bluetooth-46mm-smartwatch-con-galaxy-ai-blanco",
+      "fuente": "https://soydechollos.com/productos/samsung-galaxy-watch8-classic-bluetooth-46mm-smartwatch-con-galaxy-ai-c98ee604-2d9f-4f73-a397-0f9b90bde0a0",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "altavoz",
+      "titulo": "Xiaomi Sound Outdoor Altavoz Portátil Bluetooth 30W Azul",
+      "precio": 36.95,
+      "antes": 53.34,
+      "detalle": "En Coolmod.",
+      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.coolmod.com/xiaomi-sound-outdoor-s29d-30w-azul/",
+      "fuente": "https://soydechollos.com/productos/xiaomi-sound-outdoor-altavoz-portatil-bluetooth-30w-azul-ee4ae5a3-f8a9-4c9b-908e-cbd3b5538c57",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
     },
     {
       "id": "cargador",
       "titulo": "Xiaomi Mi Cargador de Pared Dual USB-A/USB-C 33W",
       "precio": 12.95,
-      "antes": 17.99,
+      "antes": 16.8,
       "detalle": "En Coolmod.",
-      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
+      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
       "enlace": "https://www.coolmod.com/xiaomi-mi-33w-wall-charger-type-a-type-c-blanco/",
       "fuente": "https://soydechollos.com/productos/xiaomi-mi-cargador-de-pared-dual-usb-a-usb-c-33w-f2ffc10c-27ee-4b48-8bb9-aac242b7f73c",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "powerbank",
-      "titulo": "Xiaomi Powerbank 10000mAh Cable Integrado",
+      "titulo": "Xiaomi Redmi Power Bank 20000 mAh 18W Fast Charge Negro",
       "precio": 16.99,
-      "antes": 23.98,
-      "detalle": "En Xiaomi.",
-      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.mi.com/es/product/xiaomi-power-bank-10000mah-integrated-cable/?gid=4223706436&skupanel=1",
-      "fuente": "https://soydechollos.com/productos/xiaomi-powerbank-10000mah-cable-integrado-beige-bd290d34-278f-44f6-9035-f03366c965e9",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "powerbank",
-      "titulo": "Xiaomi 33W Powerbank 10000mAh Beige Cable Integrado Power Bank",
-      "precio": 19.99,
-      "antes": 24.99,
+      "antes": 21.92,
       "detalle": "En Miravia.",
       "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
       "hasta": null,
-      "enlace": "https://www.miravia.es/p/i1369441043046037-s2086747490283157.html",
-      "fuente": "https://soydechollos.com/productos/xiaomi-33w-powerbank-10000mah-beige-cable-integrado-power-bank-19c35df8-09f1-4cab-bbb2-5d71f038b4a8",
+      "enlace": "https://www.miravia.es/p/i1356163123954732-s2069206355137580.html",
+      "fuente": "https://soydechollos.com/productos/xiaomi-redmi-power-bank-20000-mah-18w-fast-charge-negro-e422ecad-cfcc-4e4f-a684-01423e587807",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "localizador",
@@ -194,163 +181,124 @@
       "enlace": "https://www.amazon.es/dp/B0GJTFY58R",
       "fuente": "https://soydechollos.com/productos/localizador-apple-airtag-altavoz-potente-ip67-bluetooth-nfc-plata-blan-8bfd27af-646b-4dae-93f6-52f3554d0855",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "raton",
-      "titulo": "Logitech Lift Ratón Inalámbrico Vertical para Diestros",
-      "precio": 39.99,
-      "antes": 54.47,
-      "detalle": "En MediaMarkt.",
+      "titulo": "Ratón Logitech MX Master 3S Inalámbrico Bluetooth 8000 DPI",
+      "precio": 64.99,
+      "antes": 89.58,
+      "detalle": "En PcComponentes. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
       "hasta": null,
-      "enlace": "https://www.mediamarkt.es/es/product/_raton-logitech-lift-vertical-ergonomico-inalambrico-4000-ppp-botones-personalizables-multidispositivo-windows-mac-usb-logi-bolt-blanco-1532314.html",
-      "fuente": "https://soydechollos.com/productos/logitech-lift-raton-inalambrico-vertical-para-diestros-4000-dpi-blanco-34b8322c-b28b-4928-bde8-bf9b5a8ada4e",
+      "enlace": "https://www.pccomponentes.com/raton-logitech-mx-master-3s-inalambrico-bluetooth-8000-dpi-grafito-silencioso-ergonomico",
+      "fuente": "https://soydechollos.com/productos/raton-logitech-mx-master-3s-inalambrico-bluetooth-8000-dpi-grafito-sil-5666d20a-1a5d-42f3-bef3-5c63dafdeefe",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "raton",
       "titulo": "Logitech G203 Lightsync 2 Ratón Gaming 8000DPI RGB",
       "precio": 18.99,
-      "antes": 25.58,
+      "antes": 25.29,
       "detalle": "En Amazon.",
       "condiciones": "El precio de antes es el precio medio de otras 8 tiendas.",
       "hasta": null,
       "enlace": "https://www.amazon.es/dp/B07W5JKFQC",
       "fuente": "https://soydechollos.com/productos/logitech-g203-lightsync-2nd-gen-raton-gaming-8000dpi-rgb-negro-9faaab19-b693-48a8-8245-c7ce06c11eaf",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "teclado",
+      "titulo": "Teclado inalámbrico Logitech MX Keys Mini Gris pálido",
+      "precio": 70.99,
+      "antes": 92.88,
+      "detalle": "En MediaMarkt. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.mediamarkt.es/es/product/_teclado-inalambrico-microsoft-mx-keys-mini-para-apple-macwindows-bluetooth-10-dias-gris-palido-1517193.html",
+      "fuente": "https://soydechollos.com/productos/logitech-teclado-inalambrico-logitech-mx-keys-mini-gris-palido-9a05c611-0387-4bd5-b9c8-65c9a70eb121",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
     },
     {
       "id": "teclado",
       "titulo": "Teclado + ratón inalámbricos Logitech Slim Combo MK470",
-      "precio": 32.99,
-      "antes": 46.99,
-      "detalle": "En MediaMarkt. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 7 tiendas.",
+      "precio": 35.99,
+      "antes": 46.49,
+      "detalle": "En MediaMarkt.",
+      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
       "hasta": null,
       "enlace": "https://www.mediamarkt.es/es/product/_pack-teclado-raton-logitech-mk470-inalambrico-raton-ambidiestro-usb-windows-teclas-de-acceso-directo-pilas-18-meses-negro-1465227.html",
       "fuente": "https://soydechollos.com/productos/logitech-teclado-raton-inalambricos-logitech-slim-combo-mk470-c4362efd-a59d-404f-9810-2d619b166871",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "teclado",
-      "titulo": "Teclado Logitech MX Keys Mini Inalámbrico Bluetooth",
-      "precio": 70.2,
-      "antes": 89.99,
-      "detalle": "En Amazon. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 7 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B07W5JKWTF",
-      "fuente": "https://soydechollos.com/productos/teclado-logitech-mx-keys-mini-inalambrico-bluetooth-para-multiples-dis-31a91b19-71fa-47e0-95e0-5b6809958fcf",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "router",
-      "titulo": "TP-Link Archer AX75E Router",
-      "precio": 124.99,
-      "antes": 162.06,
-      "detalle": "En PcComponentes. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.pccomponentes.com/tp-link-archer-axe75-router-wifi-6e-axe5400-tribanda",
-      "fuente": "https://soydechollos.com/productos/tp-link-archer-ax75e-router-wifi-6e-axe5400-tribanda-94a0807a-de6a-4b96-a46a-50e843289fb4",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "cocina",
       "titulo": "Cafetera Expresso Manual DeLonghi EC9155.W",
       "precio": 379.9,
-      "antes": 507.18,
+      "antes": 571.24,
       "detalle": "En Amazon.",
       "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
       "hasta": null,
       "enlace": "https://www.amazon.es/dp/B0B8JV43LL",
       "fuente": "https://soydechollos.com/productos/cafetera-expresso-manual-delonghi-ec9155-w-1-7-l-inox-y-blanco-024a0bd6-ab0f-4fc4-8b30-56433fba8acd",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "freidora",
       "titulo": "AIGOSTAR Freidora de Aire sin Aceite 7L",
       "precio": 52.94,
-      "antes": 91.28,
+      "antes": 89.29,
       "detalle": "En Carrefour. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
       "hasta": null,
       "enlace": "https://www.carrefour.es/freidora-de-aire-inteligente-sin-aceite-7l-1900w-aigostar/8719138819089/p",
       "fuente": "https://soydechollos.com/productos/aigostar-freidora-de-aire-sin-aceite-7l-1900w-inteligente-conexion-wif-fafd88ea-a320-42de-a88e-49f7326f10f1",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "tostadora",
-      "titulo": "Parrilla eléctrica Taurus MYGRILL VINTAGE 1000 W",
-      "precio": 21.99,
-      "antes": 38.06,
-      "detalle": "En PcComponentes.",
-      "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.pccomponentes.com/parrilla-electrica-taurus-mygrill-vintage-1000-w-antiadherente-vintage",
-      "fuente": "https://soydechollos.com/productos/parrilla-electrica-taurus-mygrill-vintage-1000-w-antiadherente-vintage-9d9a8ff1-d8f2-4bcf-afab-e0fb961bc162",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "horno",
       "titulo": "Hisense GG633B Placa de Gas 3 Zonas 60cm Cristal Negro",
       "precio": 98.3,
-      "antes": 131.5,
+      "antes": 135.07,
       "detalle": "En Amazon. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
       "hasta": null,
       "enlace": "https://www.amazon.es/dp/B08TPDT2CP?th=1&psc=1",
       "fuente": "https://soydechollos.com/productos/hisense-gg633b-placa-de-gas-3-zonas-60cm-cristal-negro-3007d4fb-42d8-4bb3-a4a7-f7919906d92f",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "sarten",
-      "titulo": "Bra Isogona BRA Efficient Sartén Antiadherente Apta Inducción",
-      "precio": 20.29,
-      "antes": 30.25,
-      "detalle": "En Amazon.",
-      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B003TOKJ6Y",
-      "fuente": "https://soydechollos.com/productos/bra-efficient-sarten-antiadherente-apta-induccion-20cm-9cf79851-41c2-4d7f-a0b2-5b87fc972acc",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "estanteria",
-      "titulo": "Estantería Metálica Galvanizada Nyana Home 875kg 5 Baldas",
-      "precio": 23.9,
-      "antes": 45.89,
-      "detalle": "En Leroy Merlin.",
-      "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.leroymerlin.es/productos/estanteria-metalica-galvanizada-180x90x40-cm-nyana-home-5-baldas-peso-maximo-balda-175-kg-peso-maximo-soportado-875-kg-86712237.html?highlightedOfferCode=4418ce578578bd36a435f1c0c7d4bb7c39e08341",
-      "fuente": "https://soydechollos.com/productos/estanteria-metalica-galvanizada-nyana-home-875kg-5-baldas-180x90x40cm-3edba465-bbbf-4675-9f0d-110352e408ec",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "lampara",
       "titulo": "Ksix Celeste Plafón Smartled Diseño Cuadrado",
-      "precio": 63.97,
-      "antes": 102.99,
+      "precio": 59.39,
+      "antes": 99.99,
       "detalle": "En Carrefour.",
       "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
       "hasta": null,
       "enlace": "https://www.carrefour.es/plafon-smartled-ksix-celeste-diseno-cuadrado-altavoz-rgbic-cct-485-x-485-x-9-cm-4450-lm-35w-app-tuya-blanco/8427542135830/p",
       "fuente": "https://soydechollos.com/productos/ksix-celeste-plafon-smartled-diseno-cuadrado-altavoz-rgbic-cct-48-5-x-dfa25615-7d07-4f9b-bc6a-b7f13cf45f91",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "cepillo",
+      "titulo": "Oral-B Pro Kids Vitality Pro Kids Frozen Cepillo De Dientes",
+      "precio": 19.99,
+      "antes": 29.4,
+      "detalle": "En Amazon.",
+      "condiciones": "El precio de antes es el precio medio de otras 7 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.amazon.es/dp/B0C6MC32YN",
+      "fuente": "https://soydechollos.com/productos/oral-b-pro-kids-vitality-pro-kids-frozen-cepillo-de-dientes-electrico-6aa1e509-5b7b-4a05-b553-b0393083503e",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
     },
     {
       "id": "cepillo",
@@ -363,7 +311,33 @@
       "enlace": "https://www.primor.eu/es_es/oral-b-set-spiderman-cepillo-electrico-funda-de-viaje-86807.html",
       "fuente": "https://soydechollos.com/productos/oral-b-pro-kids-vitality-pro-kids-spiderman-funda-de-viaje-7ebd7ed7-5609-4db6-be86-bcd8cf52d3c5",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "afeitadora",
+      "titulo": "Cortapelos Braun Inalámbrico 14 Niveles 120min Autonomía",
+      "precio": 46.0,
+      "antes": 69.9,
+      "detalle": "En Miravia.",
+      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.miravia.es/p/i1356021722915234-s2087305743634850.html",
+      "fuente": "https://soydechollos.com/productos/cortapelos-braun-inalambrico-14-niveles-120min-autonomia-carga-rapida-9b81eb2c-870c-43de-9d6f-3cef19e70310",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "afeitadora",
+      "titulo": "Braun Recortadora Corporal",
+      "precio": 42.0,
+      "antes": 52.95,
+      "detalle": "En Miravia.",
+      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.miravia.es/p/i1355784727589191-s2087307387777351.html",
+      "fuente": "https://soydechollos.com/productos/recortadora-corporal-braun-series-5-100-resistente-al-agua-skinguard-b-488eae6d-6ef3-4e2f-ba1f-71e03cf83d5f",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
     },
     {
       "id": "champu",
@@ -376,59 +350,72 @@
       "enlace": "https://www.promofarma.com/es/apivita-champu-uso-diario-250-ml/p-71919",
       "fuente": "https://soydechollos.com/productos/apivita-champu-suave-natural-250-ml-apivita-01501e7a-5671-4147-9f69-ab5d8b17af77",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "champu",
-      "titulo": "Klorane Champú Fortalecedor",
-      "precio": 11.99,
-      "antes": 16.25,
-      "detalle": "En Atida. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 7 tiendas.",
+      "titulo": "Vichy Dercos Champú Acondicionador Anticaspa DS 2 en 1",
+      "precio": 12.48,
+      "antes": 15.62,
+      "detalle": "En Primor.",
+      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
       "hasta": null,
-      "enlace": "https://www.atida.com/es-es/klorane-champu-leche-de-almendras-400-ml",
-      "fuente": "https://soydechollos.com/productos/klorane-champu-fortalecedor-con-almendra-400-ml-klorane-ae6b194e-9226-4a28-8302-deb51a78e0f3",
+      "enlace": "https://www.primor.eu/es_es/vichy-dercos-champu-acondicionador-anticaspa-ds-2-en-1-114411.html",
+      "fuente": "https://soydechollos.com/productos/vichy-dercos-champu-acondicionador-anticaspa-ds-2-en-1-200-ml-vichy-de-86f07e2b-ae1a-422b-a923-bb50063bb88b",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "crema",
-      "titulo": "CeraVe Limpiador Control Imperfecciones con ácido salicílico",
-      "precio": 10.69,
-      "antes": 13.7,
-      "detalle": "En Primor.",
-      "condiciones": "El precio de antes es el precio medio de otras 9 tiendas.",
+      "titulo": "Clinique Moisture Surge Active Glow Sérum Iluminador",
+      "precio": 24.52,
+      "antes": 42.61,
+      "detalle": "En Primor. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
       "hasta": null,
-      "enlace": "https://www.primor.eu/es_es/cerave-limpiador-control-imperfecciones-126737.html",
-      "fuente": "https://soydechollos.com/productos/cerave-limpiador-control-imperfecciones-con-acido-salicilico-para-piel-ad815b6e-a9c8-458e-864a-cc446b689d7d",
+      "enlace": "https://www.primor.eu/es_es/clinique-serum-iluminador-moisture-surge-active-glow-122889.html",
+      "fuente": "https://soydechollos.com/productos/clinique-moisture-surge-active-glow-serum-iluminador-1939e216-114b-407a-ad14-8ab373c4f728",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "crema",
+      "titulo": "Bioderma Protector Facial Photoderm Xdefense Ultra-fluid",
+      "precio": 12.69,
+      "antes": 16.37,
+      "detalle": "En PROMOFARMA.",
+      "condiciones": "El precio de antes es el precio medio de otras 8 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.promofarma.com/es/bioderma-photoderm-xdefense-tono-04-spf-50-40-ml/p-781425",
+      "fuente": "https://soydechollos.com/productos/bioderma-protector-facial-photoderm-xdefense-ultra-fluid-spf50-40-ml-b-d4c4529a-b66d-4f3d-b143-080de05440c4",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
     },
     {
       "id": "solar",
-      "titulo": "Neutrogena Crema Hidratante Facial Collagen Bank Crema Spf30",
-      "precio": 12.02,
-      "antes": 26.42,
-      "detalle": "En Amazon.",
-      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
+      "titulo": "Bioderma Protector Facial Photoderm Xdefense Ultra-fluid",
+      "precio": 12.69,
+      "antes": 16.37,
+      "detalle": "En PROMOFARMA.",
+      "condiciones": "El precio de antes es el precio medio de otras 8 tiendas.",
       "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B0FPR5S2VR",
-      "fuente": "https://soydechollos.com/productos/neutrogena-crema-hidratante-facial-collagen-bank-crema-spf30-neutrogen-12f69663-b7b2-44e2-a4d8-654a42c6f0f7",
+      "enlace": "https://www.promofarma.com/es/bioderma-photoderm-xdefense-tono-04-spf-50-40-ml/p-781425",
+      "fuente": "https://soydechollos.com/productos/bioderma-protector-facial-photoderm-xdefense-ultra-fluid-spf50-40-ml-b-d4c4529a-b66d-4f3d-b143-080de05440c4",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "perfume",
-      "titulo": "Boss The Scent Hugo Eau de Parfum",
-      "precio": 39.95,
-      "antes": 58.9,
-      "detalle": "En Primor. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
+      "titulo": "Chloé Nomade Eau de Parfum",
+      "precio": 34.94,
+      "antes": 54.19,
+      "detalle": "En Primor.",
+      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
-      "enlace": "https://www.primor.eu/es_es/hugo-boss-the-scent-for-her-edp-111721.html",
-      "fuente": "https://soydechollos.com/productos/boss-eau-de-parfum-boss-the-scent-hugo-boss-8126e880-ffa7-4bf2-b2ca-0f0409c6f618",
+      "enlace": "https://www.primor.eu/es_es/chloe-nomade-edp-111762.html",
+      "fuente": "https://soydechollos.com/productos/perfume-mujer-nomade-chloe-edp-30-ml-893e5fa8-812f-4601-b886-08a5b6ce3191",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "perfume",
@@ -441,7 +428,7 @@
       "enlace": "https://www.primor.eu/es_es/hugo-boss-boss-bottled-parfum-112513.html",
       "fuente": "https://soydechollos.com/productos/boss-eau-de-parfum-bottled-parfum-boss-8c5e14fe-4297-4445-8efc-91a13fb2b32f",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "maquillaje",
@@ -454,33 +441,33 @@
       "enlace": "https://www.primor.eu/es_es/shiseido-revitalessence-skin-glow-base-de-maquillaje-spf-30-pa-109054.html",
       "fuente": "https://soydechollos.com/productos/shiseido-base-de-maquillaje-revitalessence-skin-glow-foundation-30-ml-fc10a1c8-bd34-4dfe-80fe-0d6f10557696",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "maquillaje",
-      "titulo": "Base de maquillaje Synchro Skin Self-Refreshing Custom Powder",
-      "precio": 36.49,
-      "antes": 51.14,
-      "detalle": "En Primor. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
+      "titulo": "Maquillaje fluido Teint Miracle Lancôme",
+      "precio": 27.49,
+      "antes": 40.65,
+      "detalle": "En Primor.",
+      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
-      "enlace": "https://www.primor.eu/es_es/shiseido-synchro-skin-self-refreshing-custom-finish-powder-base-de-maquillaje-110192.html",
-      "fuente": "https://soydechollos.com/productos/shiseido-base-de-maquillaje-synchro-skin-self-refreshing-custom-powder-f59a9126-6814-4293-95bd-c30630653083",
+      "enlace": "https://www.primor.eu/es_es/lancome-base-de-maquillaje-teint-miracle-109587.html",
+      "fuente": "https://soydechollos.com/productos/lancome-maquillaje-fluido-teint-miracle-lancome-6654f1f8-8cfb-4f49-b35e-65ac0462ce2b",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "parafarmacia",
       "titulo": "DR Jart+ DR JART Plus Ceramidin Bálsamo labial hidratante",
-      "precio": 10.95,
-      "antes": 15.89,
-      "detalle": "En Primor.",
-      "condiciones": "El precio de antes es el precio medio de otras 7 tiendas.",
+      "precio": 9.9,
+      "antes": 16.0,
+      "detalle": "En Primor. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 8 tiendas.",
       "hasta": null,
       "enlace": "https://www.primor.eu/es_es/dr-jart-ceramidin-balsamo-labial-hidratante-122365.html",
       "fuente": "https://soydechollos.com/productos/dr-jart-ceramidin-balsamo-labial-hidratante-7ml-dr-jart-5cf930b6-de86-43f6-8a22-572a7e6fe48d",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "parafarmacia",
@@ -493,7 +480,7 @@
       "enlace": "https://www.promofarma.com/es/rene-furterer-naturia-balsamo-lacteo-desenredante-150-ml/p-559123",
       "fuente": "https://soydechollos.com/productos/rene-furterer-balsamo-lacteo-desenredante-naturia-150-ml-rene-furterer-fff692fc-6869-4958-9717-5b39e49344d2",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "panales",
@@ -506,20 +493,20 @@
       "enlace": "https://www.promofarma.com/es/suavinex-pomada-protectora-calmante-pantenol-para-rozaduras-75-ml/p-742007",
       "fuente": "https://soydechollos.com/productos/suavinex-pomada-protectora-reparadora-75-ml-31662d8c-78ff-4ffe-91d8-8e79c4be9438",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
-      "id": "panales",
-      "titulo": "Pack ahorro dodot pañal sensitive talla 3",
-      "precio": 19.95,
-      "antes": 25.2,
-      "detalle": "En Primor.",
-      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
+      "id": "carrito",
+      "titulo": "Asalvo Silla de Paseo Ultraligera Milan Ligera",
+      "precio": 65.01,
+      "antes": 85.99,
+      "detalle": "En Miravia.",
+      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
       "hasta": null,
-      "enlace": "https://www.primor.eu/es_es/dodot-pa-ales-sensitive-talla-3-92265.html",
-      "fuente": "https://soydechollos.com/productos/pack-ahorro-dodot-panal-sensitive-talla-3-00147c40-6393-45a7-95e1-de5b27db20df",
+      "enlace": "https://www.miravia.es/p/i1364664667425748-s2081970062707668.html",
+      "fuente": "https://soydechollos.com/productos/asalvo-silla-de-paseo-ultraligera-milan-ligera-compacta-y-confortable-d70c0364-e49e-4b4d-b17f-1ed32279ebdc",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "lactancia",
@@ -532,33 +519,33 @@
       "enlace": "https://www.amazon.es/dp/B08DPPY1SC",
       "fuente": "https://soydechollos.com/productos/philips-avent-scf293-00-esterilizador-y-secador-electrico-de-vapor-par-c12a63c7-e482-440f-a42c-9286bd35f541",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "lactancia",
       "titulo": "MAM Biberón Easy Start anticólicos",
       "precio": 10.19,
-      "antes": 15.3,
+      "antes": 15.39,
       "detalle": "En Atida. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
       "hasta": null,
       "enlace": "https://www.atida.com/es-es/biberon-anticolico-easy-start-mam-tetina-silicona-4-m-320ml-blanco",
       "fuente": "https://soydechollos.com/productos/mam-biberon-easy-start-anticolicos-320-ml-beige-573563da-6603-498c-9240-0805293f4dcc",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "juegomesa",
-      "titulo": "Rompecabezas Clementoni 35611 Stranger Things 520 piezas",
-      "precio": 29.95,
-      "antes": 42.01,
-      "detalle": "En El Corte Ingles. Es el precio más bajo registrado.",
+      "titulo": "Magic The Gathering Juego de cartas Commander Deck Vengadores",
+      "precio": 49.7,
+      "antes": 77.99,
+      "detalle": "En Amazon. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
-      "enlace": "https://www.elcorteingles.es/juguetes/A200047623-puzzle-de-520-piezas-eleven-stranger-things/",
-      "fuente": "https://soydechollos.com/productos/rompecabezas-clementoni-35611-stranger-things-520-piezas-8ea74a1e-3f86-4822-a176-7a4eb55076de",
+      "enlace": "https://www.amazon.es/dp/B0G88DCPZZ",
+      "fuente": "https://soydechollos.com/productos/magic-the-gathering-juego-de-cartas-commander-deck-vengadores-reunios-d73f4935-cde5-4f4e-b414-a629e3b97ce7",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "juegomesa",
@@ -571,59 +558,59 @@
       "enlace": "https://www.miravia.es/p/i1362994202850475-s2080288876577963.html",
       "fuente": "https://soydechollos.com/productos/juego-de-mesa-virus-zacatrus-pandemia-competitiva-faffef93-6d34-4d8c-8e61-17e7b8a9241b",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "juguete",
-      "titulo": "Diset Juego Hitster Rock 300 tarjetas musicales app gratuita",
-      "precio": 14.65,
-      "antes": 24.99,
+      "titulo": "LEGO Icons Ferrari F2004 y Michael Schumacher 11375 735 piezas",
+      "precio": 64.99,
+      "antes": 89.99,
       "detalle": "En Amazon.",
-      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
+      "condiciones": "El precio de antes es el precio medio de otras 7 tiendas.",
       "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B0GMX4FZ67",
-      "fuente": "https://soydechollos.com/productos/juego-hitster-rock-300-tarjetas-musicales-app-gratuita-bd21f532-b194-4f1d-b25b-87014ae54e63",
+      "enlace": "https://www.amazon.es/dp/B0FPXDC8V2",
+      "fuente": "https://soydechollos.com/productos/lego-icons-ferrari-f2004-y-michael-schumacher-11375-735-piezas-d1ee8d6d-5dd5-4cca-beda-6c9bad3dcc65",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "juguete",
       "titulo": "LEGO Super Mario Mario Kart Luigi y Mach 8 72050 2234 piezas",
       "precio": 129.99,
-      "antes": 179.99,
+      "antes": 178.99,
       "detalle": "En PcComponentes.",
       "condiciones": "El precio de antes es el precio medio de otras 7 tiendas.",
       "hasta": null,
       "enlace": "https://www.pccomponentes.com/lego-super-mario-mario-kart-luigi-y-mach-8-72050-2234-piezas",
       "fuente": "https://soydechollos.com/productos/lego-super-mario-mario-kart-luigi-y-mach-8-72050-2234-piezas-cf185d27-4ea3-4865-94ed-570e8503ff9b",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "munecos",
-      "titulo": "Muñeca Articulada Monster High Frankie Stein con Mascota",
-      "precio": 15.35,
-      "antes": 34.99,
-      "detalle": "En Amazon. Es el precio más bajo registrado.",
+      "titulo": "Funko Inc Figura Funko Pop! Disney Stitch with Mood Chart",
+      "precio": 11.12,
+      "antes": 18.95,
+      "detalle": "En PcComponentes. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
       "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B0FDH2BVXH",
-      "fuente": "https://soydechollos.com/productos/muneca-articulada-monster-high-frankie-stein-con-mascota-y-7-accesorio-347feb32-819c-4e18-87af-993b896da33c",
+      "enlace": "https://www.pccomponentes.com/figura-funko-pop-disney-stitch-with-mood-chart-vinilo-coleccionable",
+      "fuente": "https://soydechollos.com/productos/figura-funko-pop-disney-stitch-with-mood-chart-vinilo-coleccionable-183e322d-abdc-47e8-8dc0-363ad23430f4",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "munecos",
-      "titulo": "Set de juguetes Playmobil 72066 Furgón Blindado Special",
-      "precio": 17.99,
-      "antes": 29.1,
-      "detalle": "En Amazon.",
-      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
+      "titulo": "Vehículo PLAYMOBIL City Action 71875 Multicolor con Figuras",
+      "precio": 29.99,
+      "antes": 51.03,
+      "detalle": "En El Corte Ingles. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
       "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B0G6732WBP",
-      "fuente": "https://soydechollos.com/productos/set-de-juguetes-playmobil-72066-furgon-blindado-special-forces-56-piez-240b572d-4636-44f6-a33b-53e3baac0673",
+      "enlace": "https://www.elcorteingles.es/juguetes/A200044512-pick-up-persecucion-policial-playmobil/",
+      "fuente": "https://soydechollos.com/productos/vehiculo-playmobil-city-action-71875-multicolor-con-figuras-y-accesori-9b5d4c16-bb2f-4ffc-9ec8-c03ee05f31f6",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "fitness",
@@ -636,7 +623,7 @@
       "enlace": "https://www.adidas.es/mallas-cortas-essentials-high-waisted-biker-3-bandas/JE1223.html",
       "fuente": "https://soydechollos.com/productos/adidas-mallas-de-mujer-essentials-adidas-4f4b6131-c681-4a9b-b921-0e45b518dcd5",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "fitness",
@@ -649,33 +636,20 @@
       "enlace": "https://www.elcorteingles.es/deportes/A52662930-negro-pr-pantalones-cortos-de-mujer-essentials-cotton-3-bandas-adidas/",
       "fuente": "https://soydechollos.com/productos/adidas-pantalones-cortos-de-mujer-essentials-cotton-3-bandas-adidas-03401f99-b1d4-47e5-9ed8-5579f8006cd0",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "ciclismo",
-      "titulo": "Calas Pedal SPD-SL SH11 Shimano",
-      "precio": 17.19,
-      "antes": 21.51,
-      "detalle": "En Atmosfera Sport.",
-      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.atmosferasport.es/shimano/calas-pedal-spd-sl-sh11-shimano-6-grados-38141.html",
-      "fuente": "https://soydechollos.com/productos/shimano-calas-pedal-spd-sl-sh11-shimano-1dba0ee9-0826-42be-8c30-2dbf4195b852",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "camping",
       "titulo": "Zapatillas de montaña de hombre SPEED STRIKE 2 GTX Merrell",
-      "precio": 91.0,
+      "precio": 89.0,
       "antes": 129.99,
-      "detalle": "En Atmosfera Sport.",
+      "detalle": "En CASAS Club. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
       "hasta": null,
-      "enlace": "https://www.atmosferasport.es/merrell/zapatillas-de-montana-merrell-speed-strike-2-gtx-beluga-mujer-181327.html",
+      "enlace": "https://www.casasclub.com/es/71542043-97-zapatillas-speed-strike-2-gtx",
       "fuente": "https://soydechollos.com/productos/merrell-zapatillas-de-montana-de-hombre-speed-strike-2-gtx-merrell-8962932a-bb3e-47a3-868e-f4a9705d6f53",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "camping",
@@ -685,127 +659,140 @@
       "detalle": "En 365Rider. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
       "hasta": null,
-      "enlace": "https://www.365rider.com/zapatillas-running-hombre/23285-144967-zapatillas-merrell-promorph-negro-azul-aw26.html",
-      "fuente": "https://soydechollos.com/productos/merrell-zapatilla-de-trail-running-de-hombre-promorph-merrell-6a45b91f-f9fc-4822-b82a-7f5fe172d7cb",
+      "enlace": "https://www.365rider.com/zapatillas-running-hombre/23285-144968-zapatillas-merrell-promorph-negro-azul-aw26.html",
+      "fuente": "https://soydechollos.com/productos/merrell-zapatilla-de-trail-running-de-hombre-promorph-merrell-1988844a-c97b-43ad-936e-e6cb8118d3f2",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "padel",
-      "titulo": "Pala de pádel Cross IT Carbon 2026 adidas",
-      "precio": 109.95,
-      "antes": 158.5,
-      "detalle": "En Padel Market. Es el precio más bajo registrado.",
+      "titulo": "Pala de Pádel Bullpadel Pearl Cloud 2025",
+      "precio": 89.95,
+      "antes": 120.62,
+      "detalle": "En Miravia. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
-      "enlace": "https://padelmarket.com/es-eu/products/adidas-cross-it-carbon-2026-pala?variant=56339577799029",
-      "fuente": "https://soydechollos.com/productos/adidas-pala-de-padel-cross-it-carbon-2026-adidas-b90f09c5-6946-4803-9e3e-2d88eedbdec2",
+      "enlace": "https://www.miravia.es/p/i1374120830816252-s2090694404145148.html",
+      "fuente": "https://soydechollos.com/productos/pala-de-padel-bullpadel-pearl-cloud-2025-c01bbfbf-2d3f-4575-9c84-236f047020c8",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "padel",
       "titulo": "Palas de pádel NEURON 02 EDGE Bullpadel",
       "precio": 164.99,
-      "antes": 211.95,
+      "antes": 212.0,
       "detalle": "En El Corte Ingles.",
       "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
       "enlace": "https://www.elcorteingles.es/deportes/A56638778-negro-pr-palas-de-padel-neuron-02-edge-bullpadel/",
       "fuente": "https://soydechollos.com/productos/bullpadel-palas-de-padel-neuron-02-edge-bullpadel-8bd5ddec-a965-4472-b960-4ead05a7d0b6",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "otrosdeportes",
-      "titulo": "Camiseta de niños 1ª equipación España Mundial 2026 adidas",
-      "precio": 37.5,
-      "antes": 74.99,
-      "detalle": "En Atmosfera Sport. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
+      "titulo": "Camiseta de hombre 2ª equipación Liverpool FC 2026-2027 adidas",
+      "precio": 45.0,
+      "antes": 89.99,
+      "detalle": "En Foot Locker. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
-      "enlace": "https://www.atmosferasport.es/adidas/camiseta-de-futbol-adidas-espana-26-infantil-rojo-159303.html",
-      "fuente": "https://soydechollos.com/productos/adidas-camiseta-de-ninos-1-equipacion-espana-mundial-2026-adidas-b840d8b0-3c13-4aa4-a321-0c189a9cd7d3",
+      "enlace": "https://www.footlocker.es/es/product/~/317140592410.html",
+      "fuente": "https://soydechollos.com/productos/adidas-camiseta-de-hombre-2-equipacion-liverpool-fc-2026-2027-adidas-a4d75204-2627-4a42-ab90-b13188b2996a",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "otrosdeportes",
-      "titulo": "Camiseta de niños 1ª equipación Italia Mundial 2026 adidas",
-      "precio": 49.99,
-      "antes": 74.99,
-      "detalle": "En Decimas. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
+      "titulo": "Camiseta De Niño 1º Equipación Juventus FC 2026-2027 Adidas",
+      "precio": 35.0,
+      "antes": 67.49,
+      "detalle": "En Foot Locker. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
-      "enlace": "https://www.decimas.com/es-es/camiseta-futbol-adidas-figh-nino-adi7260008.html",
-      "fuente": "https://soydechollos.com/productos/adidas-camiseta-de-ninos-1-equipacion-italia-mundial-2026-adidas-e073786e-1819-4923-a3c8-5fcf7f4ffaf2",
+      "enlace": "https://www.footlocker.es/es/product/~/318804233010.html",
+      "fuente": "https://soydechollos.com/productos/adidas-camiseta-de-nino-1-equipacion-juventus-fc-2026-2027-adidas-814406c9-f477-478e-b712-7d726ba37037",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "patinete",
       "titulo": "XIAOMI Patinete eléctrico Xiaomi Electric Scooter 5 MAX",
       "precio": 399.0,
-      "antes": 599.99,
+      "antes": 499.5,
       "detalle": "En PcComponentes.",
-      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
+      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
       "enlace": "https://www.pccomponentes.com/xiaomi-electric-scooter-5-max-patinete-electrico-400w-10-negro",
       "fuente": "https://soydechollos.com/productos/xiaomi-patinete-electrico-xiaomi-electric-scooter-5-max-12a6b1d2-2011-438d-8e4e-188374bb8a4b",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "zapatillas",
-      "titulo": "Puma Club Ii Era",
-      "precio": 29.99,
-      "antes": 55.99,
-      "detalle": "En Decimas. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
+      "titulo": "Converse Chuck Taylor All Star Baja Lona",
+      "precio": 33.0,
+      "antes": 59.0,
+      "detalle": "En Foot Locker. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
       "hasta": null,
-      "enlace": "https://www.decimas.com/es-es/zapatilla-casual-puma-club-hombre-pum5240018.html",
-      "fuente": "https://soydechollos.com/productos/puma-zapatillas-casual-unisex-puma-club-ii-era-puma-96b87d1b-76ba-490a-a4c5-8a322b635d21",
+      "enlace": "https://www.footlocker.es/es/product/~/314550774104.html",
+      "fuente": "https://soydechollos.com/productos/converse-zapatillas-casual-unisex-chuck-taylor-all-star-baja-lona-conv-5939d3ac-f2af-4040-9e78-f1f9dc3b991a",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "calzado",
-      "titulo": "Taewkondo Mei Ballet de mujer Adidas Blanco / gris",
+      "titulo": "Taewkondo Mei Ballet de mujer Adidas Blanco / plata",
       "precio": 45.0,
-      "antes": 97.5,
+      "antes": 93.5,
       "detalle": "En Foot Locker. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
       "hasta": null,
       "enlace": "https://www.footlocker.es/es/product/~/315216952002.html",
       "fuente": "https://soydechollos.com/productos/adidas-taewkondo-mei-ballet-de-mujer-adidas-40e669a2-0684-4cc8-b45b-f383ebc6357f",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "calzado",
+      "titulo": "Skechers Deportivo walking con slip ins Marrón",
+      "precio": 55.15,
+      "antes": 76.47,
+      "detalle": "En Miravia.",
+      "condiciones": "El precio de antes es el precio medio de otras 4 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.miravia.es/p/i1374109434264419-s2090658466093923.html",
+      "fuente": "https://soydechollos.com/productos/skechers-deportivo-walking-con-slip-ins-249b5bfa-4343-4037-80e3-27d2bea97521",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
     },
     {
       "id": "ropahombre",
-      "titulo": "Camiseta de hombre 1ª equipación España Mundial 2026 adidas",
-      "precio": 50.0,
-      "antes": 99.99,
-      "detalle": "En Atmosfera Sport. Es el precio más bajo registrado.",
+      "titulo": "Camiseta de hombre 2ª equipación Real Madrid CF 2026-2027",
+      "precio": 45.0,
+      "antes": 89.99,
+      "detalle": "En Foot Locker. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
       "hasta": null,
-      "enlace": "https://www.atmosferasport.es/deportes/camiseta-adidas-espana-26-rojo-159300.html",
-      "fuente": "https://soydechollos.com/productos/adidas-camiseta-de-hombre-1-equipacion-espana-mundial-2026-adidas-5476fe31-5022-498b-b3f3-cd6e4a176a98",
+      "enlace": "https://www.footlocker.es/es/product/~/317140588940.html",
+      "fuente": "https://soydechollos.com/productos/adidas-camiseta-de-hombre-2-equipacion-real-madrid-cf-2026-2027-adidas-fa8b77b9-4488-4d57-9747-532de0946427",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "ropahombre",
-      "titulo": "Pantalón de hombre Workout Essentials Adidas Azul oscuro",
-      "precio": 24.99,
-      "antes": 44.99,
-      "detalle": "En Amazon. Es el precio más bajo registrado.",
+      "titulo": "Camiseta de hombre 2ª equipación Arsenal FC 2026-2027 adidas",
+      "precio": 45.0,
+      "antes": 89.99,
+      "detalle": "En Foot Locker. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
       "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B0F58HXKG3",
-      "fuente": "https://soydechollos.com/productos/adidas-pantalon-de-hombre-workout-essentials-adidas-27e809b8-8d12-486d-b426-602b8bf16a9b",
+      "enlace": "https://www.footlocker.es/es/product/~/317140355828.html",
+      "fuente": "https://soydechollos.com/productos/adidas-camiseta-de-hombre-2-equipacion-arsenal-fc-2026-2027-adidas-4a861436-3fcc-485a-b4fb-a6b0cb6789ee",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "ropamujer",
@@ -818,11 +805,11 @@
       "enlace": "https://www.adidas.es/camiseta-de-algodon-con-logotipo-pequeno-essentials/JC5945.html",
       "fuente": "https://soydechollos.com/productos/camiseta-de-manga-corta-adidas-para-mujer-en-color-blanco-90ddb99f-f242-43df-b739-cf4332cc4b57",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "ropamujer",
-      "titulo": "Mallas de mujer Essentials Adidas Negro",
+      "titulo": "Mallas de mujer Essentials Adidas Negro / blanco",
       "precio": 15.0,
       "antes": 24.99,
       "detalle": "En adidas. Es el precio más bajo registrado.",
@@ -831,20 +818,7 @@
       "enlace": "https://www.adidas.es/mallas-cortas-essentials-high-waisted-biker-3-bandas/JE1223.html",
       "fuente": "https://soydechollos.com/productos/adidas-mallas-de-mujer-essentials-adidas-fd9b0f0a-b10a-47db-833f-01fd96df887a",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "mochila",
-      "titulo": "Mochila Classic Back-to-School 3 bandas Unisex Adidas",
-      "precio": 15.95,
-      "antes": 27.99,
-      "detalle": "En Amazon. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B0CZLP3F2N",
-      "fuente": "https://soydechollos.com/productos/adidas-mochila-classic-back-to-school-3-bandas-unisex-adidas-1ce20b87-2ad8-4651-8d74-d36a817f7f56",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "mochila",
@@ -857,20 +831,59 @@
       "enlace": "https://www.adidas.es/mochila-classic-3-bar-logo/JI6953.html",
       "fuente": "https://soydechollos.com/productos/adidas-mochila-classic-3-bar-logo-adidas-57a7c5fe-90ba-49f1-b932-992e28c3c41e",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "mochila",
+      "titulo": "Mochila unisex Day Pak'R Eastpak",
+      "precio": 35.99,
+      "antes": 55.0,
+      "detalle": "En El Corte Ingles. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.elcorteingles.es/deportes/MP_0538405_DAYPAKRf6a-aguamarina-pr-mochila-unisex-day-pakr-eastpak/",
+      "fuente": "https://soydechollos.com/productos/eastpak-mochila-unisex-day-pak-apos-r-eastpak-298a7229-b74c-4a8c-8230-0478762221f9",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
     },
     {
       "id": "gafas",
-      "titulo": "Hawkers Gafas de sol bel air blue denim",
-      "precio": 22.49,
-      "antes": 37.99,
-      "detalle": "En Hawkers. Es el precio más bajo registrado.",
+      "titulo": "Ray-Ban Gafas de sol RB4165 JUSTIN de hombre cuadrada",
+      "precio": 114.0,
+      "antes": 151.2,
+      "detalle": "En Miravia.",
+      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.miravia.es/p/i1367501595917739-s2087457499033003.html",
+      "fuente": "https://soydechollos.com/productos/ray-ban-gafas-de-sol-rb4165-justin-de-hombre-cuadrada-en-inyectado-con-a204da8d-bacb-4e83-a99a-7d7f46284fe5",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "gafas",
+      "titulo": "Ray-Ban Gafas de sol RB4171 ERIKA de mujer ovalada",
+      "precio": 114.5,
+      "antes": 151.2,
+      "detalle": "En Miravia.",
+      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.miravia.es/p/i1367863659059197-s2087398473865213.html",
+      "fuente": "https://soydechollos.com/productos/ray-ban-gafas-de-sol-rb4171-erika-de-mujer-ovalada-en-inyectado-con-le-42f901cf-d574-4365-8502-ac25ab7813f9",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "relojpulsera",
+      "titulo": "Guess Watches Gents Reloj Hombre Caja De Acero Pulsera",
+      "precio": 144.0,
+      "antes": 249.9,
+      "detalle": "En Amazon. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
       "hasta": null,
-      "enlace": "https://www.hawkersco.com/gafas-de-sol/dust---grey-moss-HDUS26GMT0.html",
-      "fuente": "https://soydechollos.com/productos/hawkers-gafas-de-sol-bel-air-blue-denim-d7bc0013-f2b4-4a8c-af86-9ddafdb586f0",
+      "enlace": "https://www.amazon.es/dp/B08KTB6VJ3",
+      "fuente": "https://soydechollos.com/productos/guess-watches-gents-reloj-hombre-caja-de-acero-pulsera-genuine-leather-568d955f-a3b7-4044-bebb-86b1b96fec8d",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "relojpulsera",
@@ -883,33 +896,46 @@
       "enlace": "https://www.miravia.es/p/i1358882980369761-s2074492208223585.html",
       "fuente": "https://soydechollos.com/productos/orient-reloj-de-hombre-orient-contemporary-ra-ac0f06l10b-automatico-de-734c638a-d942-45e0-b87a-44202296c8f0",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
-      "id": "relojpulsera",
-      "titulo": "Reloj de hombre Orient Bambino Small Hand RA-AP0003S30B",
-      "precio": 231.0,
-      "antes": 350.0,
-      "detalle": "En Miravia.",
-      "condiciones": "El precio de antes es el precio medio de otras 3 tiendas.",
+      "id": "joyeria",
+      "titulo": "SONGMICS Joyero 2 Capas",
+      "precio": 15.81,
+      "antes": 36.99,
+      "detalle": "En Miravia. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
       "hasta": null,
-      "enlace": "https://www.miravia.es/p/i1356118705285946-s2069106280221498.html",
-      "fuente": "https://soydechollos.com/productos/orient-reloj-de-hombre-orient-bambino-small-hand-ra-ap0003s30b-automat-4435f562-9c23-40e3-892b-baedb6fd2b3a",
+      "enlace": "https://www.miravia.es/p/i1359924473606843-s2076023097156283.html",
+      "fuente": "https://soydechollos.com/productos/songmics-joyero-2-capas-joyero-con-asa-bandeja-flexible-para-joyas-caj-704efdb8-5143-4d6e-ab2f-0f1d09fa57d5",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
-      "id": "taladro",
-      "titulo": "Taladro percutor Einhell TH-ID 1000 E 1010W 3000 RPM 13 mm",
-      "precio": 46.7,
-      "antes": 59.61,
-      "detalle": "En El Corte Ingles.",
+      "id": "joyeria",
+      "titulo": "SONGMICS Caja de Relojes Estuche de Relojes con Tapa",
+      "precio": 34.26,
+      "antes": 70.99,
+      "detalle": "En Miravia.",
+      "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.miravia.es/p/i1360264129180551-s2076722113717127.html",
+      "fuente": "https://soydechollos.com/productos/songmics-caja-de-relojes-estuche-de-relojes-con-tapa-de-cristal-de-2-n-79d7d34f-cf3c-4640-9765-84631f8c9887",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "herramientas",
+      "titulo": "Fregadero Teka BE 45.40 Acero Inoxidable 1 Cubeta 450x400mm",
+      "precio": 56.32,
+      "antes": 80.9,
+      "detalle": "En PcComponentes. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
       "hasta": null,
-      "enlace": "https://www.elcorteingles.es/bricor/A52776740-taladro-percutor-electrico-con-cable-a-red-1010-w-tc-id-1000-e/",
-      "fuente": "https://soydechollos.com/productos/taladro-percutor-einhell-th-id-1000-e-1010w-3000-rpm-13-mm-ffb2bc43-7c3f-4b75-8ebe-9176ccb2b172",
+      "enlace": "https://www.pccomponentes.com/fregadero-teka-be-45-40-acero-inoxidable-1-cubeta-450x400mm-20cm-profundidad-valvula-31-2",
+      "fuente": "https://soydechollos.com/productos/fregadero-teka-be-45-40-acero-inoxidable-1-cubeta-450x400mm-20cm-profu-5102d8e2-bddf-4751-85ef-a03641d781d7",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "herramientas",
@@ -922,20 +948,7 @@
       "enlace": "https://www.amazon.es/dp/B07N6Q8PGK",
       "fuente": "https://soydechollos.com/productos/ariston-lydos-hybrid-wifi-termo-electrico-vertical-80l-a-cead543d-fccd-4b93-877d-d4077c1d71f4",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "herramientas",
-      "titulo": "Fregadero Teka BE 45.40 Acero Inoxidable 1 Cubeta 450x400mm",
-      "precio": 62.58,
-      "antes": 80.9,
-      "detalle": "En PcComponentes. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.pccomponentes.com/fregadero-teka-be-45-40-acero-inoxidable-1-cubeta-450x400mm-20cm-profundidad-valvula-31-2",
-      "fuente": "https://soydechollos.com/productos/fregadero-teka-be-45-40-acero-inoxidable-1-cubeta-450x400mm-20cm-profu-5102d8e2-bddf-4751-85ef-a03641d781d7",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "hidrolimpiadora",
@@ -948,20 +961,20 @@
       "enlace": "https://www.amazon.es/dp/B0CRW1DK2M",
       "fuente": "https://soydechollos.com/productos/karcher-k-2-universal-edition-hidrolimpiadora-para-exterior-110-bar-0fa305da-82a7-4e34-9eda-10adf8a1c7bd",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "despensa",
       "titulo": "Ana Maria Lajusticia Carbonato de Magnesio 75comp",
-      "precio": 6.89,
+      "precio": 5.99,
       "antes": 8.74,
-      "detalle": "En PROMOFARMA.",
+      "detalle": "En Atida. Es el precio más bajo registrado.",
       "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
       "hasta": null,
-      "enlace": "https://www.promofarma.com/es/ana-maria-lajusticia-carbonato-de-magnesio-75comp/p-23329",
+      "enlace": "https://www.atida.com/es-es/carbonato-de-magnesio-75-compr-ana-maria-lajusticia",
       "fuente": "https://soydechollos.com/productos/ana-maria-lajusticia-carbonato-de-magnesio-75comp-65698e44-67a5-42b5-b88b-49f7a5b38190",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "bebidas",
@@ -974,7 +987,7 @@
       "enlace": "https://www.atida.com/es-es/goldnutrition-hydrate-isotonic-h30-naranja-500-gr",
       "fuente": "https://soydechollos.com/productos/goldnutrition-hydrate-isotonic-h30-naranja-500g-gold-nutrition-bf8006a4-0dab-43ea-ba20-f5f8d35748a6",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "bebidas",
@@ -987,46 +1000,46 @@
       "enlace": "https://www.promofarma.com/es/black-bee-jalea-real-energia-guarana-20-ampollas/p-160976",
       "fuente": "https://soydechollos.com/productos/black-bee-pharmacy-jalea-real-energia-20-ampollas-0a80e213-e3c7-44e4-a6df-00ab91d69205",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "limpieza",
       "titulo": "Scottex Papel Higiénico Rollos dos Capas",
       "precio": 17.59,
-      "antes": 28.86,
+      "antes": 28.87,
       "detalle": "En Miravia.",
       "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
       "hasta": null,
       "enlace": "https://www.miravia.es/p/i1359029825060707-s2074625060421475.html",
       "fuente": "https://soydechollos.com/productos/scottex-papel-higienico-rollos-dos-capas-que-proporcionan-el-equilibro-1246b3f1-6306-4026-ab0c-736c5dbd7946",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "mascotas",
-      "titulo": "Mascota Digital Interactiva Bitzee Kpop Spin Master",
-      "precio": 27.95,
-      "antes": 39.99,
-      "detalle": "En Amazon. Es el precio más bajo registrado.",
-      "condiciones": "El precio de antes es el precio medio de otras 5 tiendas.",
-      "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B0G8J64978",
-      "fuente": "https://soydechollos.com/productos/bitzee-mascota-digital-interactiva-bitzee-kpop-spin-master-09e5c69d-b566-49bf-9f58-1a21997fd6be",
-      "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
-    },
-    {
-      "id": "mascotas",
-      "titulo": "Pedigree Dentastix Snack para perros mini y pequeños Pedigree",
-      "precio": 9.99,
-      "antes": 13.0,
-      "detalle": "En Amazon.",
+      "titulo": "Feandrea Árbol para Gatos Altura 112 cm/143cm",
+      "precio": 39.89,
+      "antes": 71.49,
+      "detalle": "En Miravia.",
       "condiciones": "El precio de antes es el precio medio de otras 2 tiendas.",
       "hasta": null,
-      "enlace": "https://www.amazon.es/dp/B007ZY4COE",
-      "fuente": "https://soydechollos.com/productos/pedigree-dentastix-snack-para-perros-mini-y-pequenos-pedigree-dentasti-d9ef3a7a-fc43-46c8-a3f6-6b6fda0688fc",
+      "enlace": "https://www.miravia.es/p/i1359174830235417-s2075551818886937.html",
+      "fuente": "https://soydechollos.com/productos/feandrea-arbol-para-gatos-altura-112-cm-143cm-torre-de-gatos-con-4-pos-f8123fe2-e282-4e15-8b9e-257aebbf5a9e",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
+    },
+    {
+      "id": "mascotas",
+      "titulo": "Robot de Entretenimiento Yoshi Interactivo con Luces",
+      "precio": 34.99,
+      "antes": 45.97,
+      "detalle": "En Amazon. Es el precio más bajo registrado.",
+      "condiciones": "El precio de antes es el precio medio de otras 6 tiendas.",
+      "hasta": null,
+      "enlace": "https://www.amazon.es/dp/B0FR9B3Q5R",
+      "fuente": "https://soydechollos.com/productos/robot-de-entretenimiento-yoshi-interactivo-con-luces-y-sonidos-super-m-0ca8982a-cfdf-4044-85c6-907ae5072da9",
+      "fuente_nombre": "Soydechollos",
+      "comprobado": "2026-12-30"
     },
     {
       "id": "libros",
@@ -1039,7 +1052,7 @@
       "enlace": "https://www.amazon.es/dp/B0CBNR2ML6",
       "fuente": "https://soydechollos.com/productos/uno-juego-de-cartas-uno-no-mercy-mattel-games-bc018b6e-0104-40e5-98f6-491a39017fea",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "libros",
@@ -1052,7 +1065,7 @@
       "enlace": "https://www.amazon.es/dp/B01GG1BHQC",
       "fuente": "https://soydechollos.com/productos/hasbro-gaming-juego-de-mesa-risk-hasbro-gaming-7031be05-7dce-4e4c-925e-c65a5a2df1ad",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     },
     {
       "id": "papeleria",
@@ -1065,13 +1078,13 @@
       "enlace": "https://www.amazon.es/dp/B086WNYTPZ",
       "fuente": "https://soydechollos.com/productos/faber-lapiz-faber-castell-black-edition-36-colores-surtidos-black-edit-97224691-c7d2-4341-aae1-d03411d61906",
       "fuente_nombre": "Soydechollos",
-      "comprobado": "2026-12-27"
+      "comprobado": "2026-12-30"
     }
   ],
   "confirmadas": {
-    "spotify": "2026-12-27",
-    "audible": "2026-12-27",
-    "coursera": "2026-12-27"
+    "spotify": "2026-12-30",
+    "audible": "2026-12-30",
+    "coursera": "2026-12-30"
   },
   "retiradas": []
 }
